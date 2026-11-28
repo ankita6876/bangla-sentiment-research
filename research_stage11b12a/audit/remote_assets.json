@@ -1,0 +1,242 @@
+[
+  {
+    "local_name": "SentNoB_BanglaBERT.npz",
+    "remote_name": "SentNoB_BanglaBERT_dfca9357833a.npz",
+    "asset_id": 805363990,
+    "sha256": "dfca9357833a76fc2e0a9ed20efa1df9f9dce876bf7faee1373b8b9a1ea8fb32",
+    "bytes": 794221,
+    "remote_verified": true
+  },
+  {
+    "local_name": "SentiGOLD_BanglaBERT.npz",
+    "remote_name": "SentiGOLD_BanglaBERT_249b0a418f3e.npz",
+    "asset_id": 805368350,
+    "sha256": "249b0a418f3e51bba7cdd8d30e660559295d2458a23794e8cc32fcf3613d12d7",
+    "bytes": 4111687,
+    "remote_verified": true
+  },
+  {
+    "local_name": "SentNoB_XLM-RoBERTa.npz",
+    "remote_name": "SentNoB_XLM-RoBERTa_748a706f72d7.npz",
+    "asset_id": 805369761,
+    "sha256": "748a706f72d7a56a1a07df93e60e675827a67366d76d24c764c65e9b745db7e7",
+    "bytes": 794697,
+    "remote_verified": true
+  },
+  {
+    "local_name": "SentiGOLD_XLM-RoBERTa.npz",
+    "remote_name": "SentiGOLD_XLM-RoBERTa_2903e76edf90.npz",
+    "asset_id": 805373511,
+    "sha256": "2903e76edf90a69c0520ada6e459de3148f3777090e30b1d740ad69d0c0bf864",
+    "bytes": 4114010,
+    "remote_verified": true
+  },
+  {
+    "local_name": "SentNoB_mBERT.npz",
+    "remote_name": "SentNoB_mBERT_65af52c2311b.npz",
+    "asset_id": 805374669,
+    "sha256": "65af52c2311bc11c1943660d9d4c8b6793e1d2d32b961416a22fcfb240ae220d",
+    "bytes": 794604,
+    "remote_verified": true
+  },
+  {
+    "local_name": "SentiGOLD_mBERT.npz",
+    "remote_name": "SentiGOLD_mBERT_2aac7536eab8.npz",
+    "asset_id": 805379094,
+    "sha256": "2aac7536eab88e122a9c79131612be8c33c07bc95d32d2d88af13638498be815",
+    "bytes": 4114074,
+    "remote_verified": true
+  },
+  {
+    "local_name": "SentNoB_base_standard.npz",
+    "remote_name": "SentNoB_base_standard_997828080b1f.npz",
+    "asset_id": 805380655,
+    "sha256": "997828080b1f8f51d36c87ad2735173c579163603dbd0022b2f30dec5aa50354",
+    "bytes": 794348,
+    "remote_verified": true
+  },
+  {
+    "local_name": "SentiGOLD_base_standard.npz",
+    "remote_name": "SentiGOLD_base_standard_cac9cfcdd46c.npz",
+    "asset_id": 805386979,
+    "sha256": "cac9cfcdd46c87bbd4b5be1a73a817c4ba0f267629cd690235c7f363f3f7e4dc",
+    "bytes": 4112404,
+    "remote_verified": true
+  },
+  {
+    "local_name": "SentNoB_base_supcon.npz",
+    "remote_name": "SentNoB_base_supcon_92ca8e92a4af.npz",
+    "asset_id": 805388634,
+    "sha256": "92ca8e92a4aff20a1fdc7c803b6276aa8cb2506cde72e8b7dba980742f653ca3",
+    "bytes": 793734,
+    "remote_verified": true
+  },
+  {
+    "local_name": "SentiGOLD_base_supcon.npz",
+    "remote_name": "SentiGOLD_base_supcon_45b79e1fd46c.npz",
+    "asset_id": 805395566,
+    "sha256": "45b79e1fd46cbb7e02dde5fb79bf1230a2a58761bf64cff5adc38b083a573066",
+    "bytes": 4112265,
+    "remote_verified": true
+  },
+  {
+    "local_name": "SentNoB_base_prototype.npz",
+    "remote_name": "SentNoB_base_prototype_bfd1e5a1c20e.npz",
+    "asset_id": 805396947,
+    "sha256": "bfd1e5a1c20e7035b0d2d93c9b0d52d7b7a5100d582a6ca6e87226786939d4b5",
+    "bytes": 793928,
+    "remote_verified": true
+  },
+  {
+    "local_name": "SentiGOLD_base_prototype.npz",
+    "remote_name": "SentiGOLD_base_prototype_f1af8d818e1d.npz",
+    "asset_id": 805403549,
+    "sha256": "f1af8d818e1dc83579cd8e7e233b51b2e69edde6d9428f17b133007d3dd20d62",
+    "bytes": 4112658,
+    "remote_verified": true
+  },
+  {
+    "local_name": "SentNoB_base_pasnet.npz",
+    "remote_name": "SentNoB_base_pasnet_75c1e3e06897.npz",
+    "asset_id": 805405029,
+    "sha256": "75c1e3e06897faeaecddb3560ddbc0c0cafaccc23c99a2da9566cb1ad381362a",
+    "bytes": 794220,
+    "remote_verified": true
+  },
+  {
+    "local_name": "SentiGOLD_base_pasnet.npz",
+    "remote_name": "SentiGOLD_base_pasnet_2e3cc83d0a56.npz",
+    "asset_id": 805411353,
+    "sha256": "2e3cc83d0a56601616fdeb9b2bf7ce241fda366acac50c5b92d522775d638bcf",
+    "bytes": 4112908,
+    "remote_verified": true
+  },
+  {
+    "local_name": "SentNoB_large_standard.npz",
+    "remote_name": "SentNoB_large_standard_5b3eb03051c6.npz",
+    "asset_id": 805414891,
+    "sha256": "5b3eb03051c69ff1abba37f03ec40cb924bcda3ae684d8b0345fa075640c6a0a",
+    "bytes": 793832,
+    "remote_verified": true
+  },
+  {
+    "local_name": "SentiGOLD_large_standard.npz",
+    "remote_name": "SentiGOLD_large_standard_e75049c763fb.npz",
+    "asset_id": 805432300,
+    "sha256": "e75049c763fb31b779cfc169e90860c086d91fde38d70ffb9763006d3ea192b9",
+    "bytes": 4108564,
+    "remote_verified": true
+  },
+  {
+    "local_name": "SentNoB_large_pasnet.npz",
+    "remote_name": "SentNoB_large_pasnet_1b72401a444f.npz",
+    "asset_id": 805435800,
+    "sha256": "1b72401a444f4ac260cd7ed0891c3715cf5d556aad5333a9051e7987b00d7e66",
+    "bytes": 793077,
+    "remote_verified": true
+  },
+  {
+    "local_name": "SentiGOLD_large_pasnet.npz",
+    "remote_name": "SentiGOLD_large_pasnet_b6902ebc4d86.npz",
+    "asset_id": 805453461,
+    "sha256": "b6902ebc4d8678cc621c7f1688b6f6bacfb6be1917f361b281737ceabaf1671f",
+    "bytes": 4110649,
+    "remote_verified": true
+  },
+  {
+    "local_name": "SentNoB_proposed_prototype_family.npz",
+    "remote_name": "SentNoB_proposed_prototype_family_2c18b04fe18a.npz",
+    "asset_id": 805453640,
+    "sha256": "2c18b04fe18adf2b024c6c6f8c31d547f308eb6dd529619dacfbf627b95eea24",
+    "bytes": 793713,
+    "remote_verified": true
+  },
+  {
+    "local_name": "SentNoB_base_large_standard.npz",
+    "remote_name": "SentNoB_base_large_standard_7403ec9f2449.npz",
+    "asset_id": 805453680,
+    "sha256": "7403ec9f2449a1057dcc90ea3701646d8d0919b2d4f7d77d54354f55131b7097",
+    "bytes": 793865,
+    "remote_verified": true
+  },
+  {
+    "local_name": "SentNoB_three_member_standard.npz",
+    "remote_name": "SentNoB_three_member_standard_b99b13a82bcc.npz",
+    "asset_id": 805453702,
+    "sha256": "b99b13a82bcc36692593d85ed41f34d091990d5485bf9545b8c4202de598b7ee",
+    "bytes": 793601,
+    "remote_verified": true
+  },
+  {
+    "local_name": "SentNoB_base_large_pasnet.npz",
+    "remote_name": "SentNoB_base_large_pasnet_61ac669d19e5.npz",
+    "asset_id": 805453739,
+    "sha256": "61ac669d19e5c431e5635cc2de9552b15893177955d4e0cda75f0c54b08989d4",
+    "bytes": 794125,
+    "remote_verified": true
+  },
+  {
+    "local_name": "SentNoB_all_nine_models.npz",
+    "remote_name": "SentNoB_all_nine_models_48a17e597bc3.npz",
+    "asset_id": 805453766,
+    "sha256": "48a17e597bc37012d002f5137329c3c56561f689c7615f2d06c4e0a27f14ed32",
+    "bytes": 794014,
+    "remote_verified": true
+  },
+  {
+    "local_name": "SentiGOLD_proposed_prototype_family.npz",
+    "remote_name": "SentiGOLD_proposed_prototype_family_8cd94e4b702c.npz",
+    "asset_id": 805453883,
+    "sha256": "8cd94e4b702cee36da1eb48a70e2df964c665f122648b64753808221b433e75b",
+    "bytes": 4111184,
+    "remote_verified": true
+  },
+  {
+    "local_name": "SentiGOLD_base_large_standard.npz",
+    "remote_name": "SentiGOLD_base_large_standard_750e33d92cd5.npz",
+    "asset_id": 805453970,
+    "sha256": "750e33d92cd531c6d0c04477a34c491c35b85dc94ff5555fd2f7af2e7f1d42b0",
+    "bytes": 4108545,
+    "remote_verified": true
+  },
+  {
+    "local_name": "SentiGOLD_three_member_standard.npz",
+    "remote_name": "SentiGOLD_three_member_standard_e68c009d92ce.npz",
+    "asset_id": 805454069,
+    "sha256": "e68c009d92ced02d808f2e6101748a0f8c8ddc1fbf556656ca6297e11c43f6f4",
+    "bytes": 4107376,
+    "remote_verified": true
+  },
+  {
+    "local_name": "SentiGOLD_base_large_pasnet.npz",
+    "remote_name": "SentiGOLD_base_large_pasnet_fed7a5f5f616.npz",
+    "asset_id": 805454153,
+    "sha256": "fed7a5f5f6169befcf284a2b341435a0abe2222ef8be10cb5aebb67c96ab7889",
+    "bytes": 4112775,
+    "remote_verified": true
+  },
+  {
+    "local_name": "SentiGOLD_all_nine_models.npz",
+    "remote_name": "SentiGOLD_all_nine_models_3f27c92fdcc7.npz",
+    "asset_id": 805454233,
+    "sha256": "3f27c92fdcc7be23eb2139af8b5ee2019490594a70924dff9271a393701ba131",
+    "bytes": 4109019,
+    "remote_verified": true
+  },
+  {
+    "local_name": "stage12a_research_archive.zip",
+    "remote_name": "stage12a_research_archive_2130ce732299.zip",
+    "asset_id": 805456488,
+    "sha256": "2130ce732299134a7b8076c99d9749438a07fe4452cde556b7b62d321f08696f",
+    "bytes": 73595641,
+    "remote_verified": true
+  },
+  {
+    "local_name": "stage12a_remote_manifest.json",
+    "remote_name": "stage12a_remote_manifest_f54bfdc6fb14.json",
+    "asset_id": 805456596,
+    "sha256": "f54bfdc6fb145b41de0c286cd5eac585c7e221a24ffed197ee175f350a04f70f",
+    "bytes": 8121,
+    "remote_verified": true
+  }
+]

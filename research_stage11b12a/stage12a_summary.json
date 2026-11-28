@@ -1,0 +1,50 @@
+{
+  "stage": "11B–12A",
+  "external_datasets": [
+    "SentNoB",
+    "SentiGOLD"
+  ],
+  "external_samples": 83391,
+  "individual_models": 9,
+  "ensembles": 5,
+  "model_dataset_evaluations": 28,
+  "bootstrap_replicates": 5000,
+  "external_inference_completed": true,
+  "new_training": false,
+  "internal_test_tuning": false,
+  "external_threshold_tuning": false,
+  "architectural_novelty_verified": false,
+  "new_publication_figures": 15,
+  "new_figure_files": 45,
+  "remote_verified_assets": 30,
+  "manual_saving_required": false,
+  "google_drive_used": false,
+  "source_code_saved": true,
+  "dataset_decisions": [
+    {
+      "dataset": "SentNoB",
+      "best_evaluated_system": "all_nine_models",
+      "best_macro_f1": 0.606483898954464,
+      "proposed_macro_f1": 0.6018879452662274,
+      "matched_standard_ensemble_macro_f1": 0.6018052208612051,
+      "difference_percentage_points": 0.008272440502221645,
+      "ci95_low": -0.004546541494965783,
+      "ci95_high": 0.004472250963755961,
+      "holm_p": 0.7468218951035834,
+      "positive_macro_f1_ci": false
+    },
+    {
+      "dataset": "SentiGOLD",
+      "best_evaluated_system": "base_large_standard",
+      "best_macro_f1": 0.6169377124133725,
+      "proposed_macro_f1": 0.6007477647248852,
+      "matched_standard_ensemble_macro_f1": 0.6157338002361459,
+      "difference_percentage_points": -1.4986035511260654,
+      "ci95_low": -0.017258077651962737,
+      "ci95_high": -0.01274878217941714,
+      "holm_p": 7.37073651486922e-33,
+      "positive_macro_f1_ci": false
+    }
+  ],
+  "runtime_minutes": 35.69
+}
