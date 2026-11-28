@@ -1,0 +1,9 @@
+dataset,model,total_errors,neutral_related_errors,neutral_related_error_fraction,high_confidence_errors
+SentNoB,BanglaBERT,5457,4896,0.897196261682243,1881
+SentNoB,base_large_standard,5264,4602,0.8742401215805471,969
+SentNoB,three_member_standard,5343,4737,0.8865805727119596,1056
+SentNoB,proposed_prototype_family,5311,4639,0.87347015627942,2121
+SentiGOLD,BanglaBERT,27983,26280,0.9391416216988886,3593
+SentiGOLD,base_large_standard,26861,24627,0.9168310934067979,1227
+SentiGOLD,three_member_standard,27077,25189,0.9302729253610075,1400
+SentiGOLD,proposed_prototype_family,28092,26067,0.9279154207603588,6662
