@@ -1,0 +1,1 @@
+Paired document-level bootstrap 95% confidence intervals, 5,000 replicates.
