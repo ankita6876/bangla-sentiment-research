@@ -1,0 +1,24 @@
+{
+  "backbone": "csebuetnlp/banglabert_large",
+  "max_length": 96,
+  "micro_batch": 8,
+  "accumulation": 4,
+  "eval_batch": 16,
+  "epochs": 4,
+  "encoder_lr": 1e-05,
+  "head_lr": 0.0001,
+  "weight_decay": 0.01,
+  "warmup_fraction": 0.1,
+  "hidden_dim": 128,
+  "dropout": 0.15,
+  "maximum_softening": 0.15,
+  "minimum_sample_weight": 0.7,
+  "reliability_loss_weight": 0.1,
+  "screening_seed": 42,
+  "confirmation_seeds": [
+    123,
+    2026
+  ],
+  "minimum_screening_gain": 0.01,
+  "bootstrap_repetitions": 5000
+}

@@ -1,0 +1,69 @@
+{
+  "name": "standard_seed42",
+  "mode": "standard",
+  "seed": 42,
+  "config_sha256": "1387fb2f1de839d96bc807d05f144be9e2fe1d499c9d421d8e9944f8e3d01804",
+  "source_sha256": "e4f4ec5f74c9d44b698bf8880e82b12a50e5f5454c1a27818ad56a4db0f603d6",
+  "checkpoint_sha256": "4e9617f72c75a1ce6ca8b305434feb561fc551b0834d7e8f38c59ad5c113a7e9",
+  "prediction_sha256": "31fdd2918d87623f1e9510211a36c8b4765cf3140fc4811bdd92a1995de3f23b",
+  "checkpoint_size_bytes": 671872087,
+  "total_parameters": 335868675,
+  "best_epoch": 3,
+  "best_epoch_macro_f1": 0.7988181692193072,
+  "metrics": {
+    "accuracy": 0.7967391304347826,
+    "macro_f1": 0.798251929196894,
+    "macro_precision": 0.7963382016752375,
+    "macro_recall": 0.803449334208601,
+    "nll": 0.5553636073306709,
+    "brier": 0.3124513107118855,
+    "ece": 0.09233541125836575
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "training_loss": 0.7736375720331609,
+      "accuracy": 0.7701086956521739,
+      "macro_f1": 0.7702842194359155,
+      "macro_precision": 0.7698335120091836,
+      "macro_recall": 0.7840432086338615,
+      "nll": 0.5569930292677544,
+      "brier": 0.3223070888146024,
+      "ece": 0.059241877172304246
+    },
+    {
+      "epoch": 2,
+      "training_loss": 0.4441032978138853,
+      "accuracy": 0.7972826086956522,
+      "macro_f1": 0.7970981462578397,
+      "macro_precision": 0.8081253849455944,
+      "macro_recall": 0.7920050387912644,
+      "nll": 0.531974424012304,
+      "brier": 0.2985190298170684,
+      "ece": 0.06328265602174012
+    },
+    {
+      "epoch": 3,
+      "training_loss": 0.3023239923972834,
+      "accuracy": 0.7972826086956522,
+      "macro_f1": 0.7988181692193072,
+      "macro_precision": 0.7969607512424591,
+      "macro_recall": 0.8039040863686737,
+      "nll": 0.5552812843529992,
+      "brier": 0.3124074220905055,
+      "ece": 0.09210727145166497
+    },
+    {
+      "epoch": 4,
+      "training_loss": 0.2141022513321982,
+      "accuracy": 0.7945652173913044,
+      "macro_f1": 0.7957775313471199,
+      "macro_precision": 0.7927449536953786,
+      "macro_recall": 0.8028789567921585,
+      "nll": 0.6325338854026918,
+      "brier": 0.330962943897695,
+      "ece": 0.132595882014088
+    }
+  ],
+  "runtime_minutes": 17.77033080657323
+}

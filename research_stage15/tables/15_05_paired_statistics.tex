@@ -1,0 +1,13 @@
+\begin{tabular}{llrrrrrrr}
+\toprule
+candidate & reference & delta\_macro\_f1 & ci\_low & ci\_high & gained & lost & mcnemar\_p & mcnemar\_holm\_p \\
+\midrule
+full\_seed42 & matched\_control\_seed42 & 0.0053 & -0.0038 & 0.0140 & 40 & 31 & 0.3425 & 0.8984 \\
+full\_seed42 & noise\_aware\_loss\_seed42 & 0.0027 & -0.0046 & 0.0097 & 26 & 21 & 0.5601 & 0.8984 \\
+full\_seed42 & standard\_seed42 & 0.0084 & -0.0025 & 0.0194 & 62 & 47 & 0.1797 & 0.8984 \\
+full\_seed42 & locked\_banglabert & -0.0093 & -0.0245 & 0.0058 & 89 & 106 & 0.2518 & 0.8984 \\
+full\_seed42 & historical\_prototype\_family & -0.0221 & -0.0362 & -0.0083 & 65 & 106 & 0.0021 & 0.0149 \\
+full\_seed42 & historical\_base\_large\_standard & -0.0164 & -0.0299 & -0.0032 & 62 & 94 & 0.0128 & 0.0769 \\
+full\_seed42 & historical\_csenet & -0.0101 & -0.0243 & 0.0042 & 81 & 100 & 0.1808 & 0.8984 \\
+\bottomrule
+\end{tabular}

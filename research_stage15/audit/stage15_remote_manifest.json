@@ -1,0 +1,128 @@
+[
+  {
+    "name": "full_seed42_completed_f9a4b684eb25.json",
+    "asset_id": 807828482,
+    "size_bytes": 2233,
+    "digest": "sha256:f9a4b684eb252c91279d65aaa835d144aed38b3fe98a5dc34ebbe442d0727304"
+  },
+  {
+    "name": "full_seed42_model_82df40fac9c2.pt",
+    "asset_id": 807826926,
+    "size_bytes": 671907411,
+    "digest": "sha256:82df40fac9c2bdf3c79b324f6f396b57db76731d705c4731baecfb451501189e"
+  },
+  {
+    "name": "full_seed42_val_10d556cea1bf.npz",
+    "asset_id": 807828439,
+    "size_bytes": 118603,
+    "digest": "sha256:10d556cea1bfd27030da7673f5de8d7367a3074f6448d657b6d69f430cd40b95"
+  },
+  {
+    "name": "matched_control_seed42_completed_afaff196453f.json",
+    "asset_id": 807737356,
+    "size_bytes": 2226,
+    "digest": "sha256:afaff196453fb423cb1bac4075594e2bf772f2521d156c710e9d5491adb88d37"
+  },
+  {
+    "name": "matched_control_seed42_model_f7c6fdae2a77.pt",
+    "asset_id": 807736183,
+    "size_bytes": 671912038,
+    "digest": "sha256:f7c6fdae2a77b60c8e32f7b10285615c60149729d75456fe9fcce0e0926cfeeb"
+  },
+  {
+    "name": "matched_control_seed42_val_9c849308b8ea.npz",
+    "asset_id": 807737314,
+    "size_bytes": 117724,
+    "digest": "sha256:9c849308b8eae03676c1a6f5281ea194123da4a24b5688f7270dab1dac9f5cf7"
+  },
+  {
+    "name": "noise_aware_loss_seed42_completed_bf8fa17218d3.json",
+    "asset_id": 807784663,
+    "size_bytes": 2245,
+    "digest": "sha256:bf8fa17218d3a63fa35c3af339140baca8f737d3da5e79686a20ffe5173dff45"
+  },
+  {
+    "name": "noise_aware_loss_seed42_model_ba7e5cafe81c.pt",
+    "asset_id": 807783799,
+    "size_bytes": 671912447,
+    "digest": "sha256:ba7e5cafe81c74f999c9375b3ddb9fba3a2e912c08f6278506b6c8ed4166677a"
+  },
+  {
+    "name": "noise_aware_loss_seed42_val_3e66a489afab.npz",
+    "asset_id": 807784632,
+    "size_bytes": 118161,
+    "digest": "sha256:3e66a489afabb8975a7aa171d293fa88c620c3a37a8d5198e1135dac4e7d82f2"
+  },
+  {
+    "name": "sentiment_stage15_private_d2ef4c5479a4.zip",
+    "asset_id": 807829587,
+    "size_bytes": 4530271,
+    "digest": "sha256:d2ef4c5479a4d05ae4415ae3bc71e59dcd0486a2e6d86e0b67c2a9151c2ffa55"
+  },
+  {
+    "name": "stage15_aligned_predictions_6a520d948da0.npz",
+    "asset_id": 807829430,
+    "size_bytes": 520140,
+    "digest": "sha256:6a520d948da069a7a879deccd37488d127ca8bf0149588c03289618e0c656aac"
+  },
+  {
+    "name": "stage15_bootstrap_3f3684e95763.npz",
+    "asset_id": 807829474,
+    "size_bytes": 253672,
+    "digest": "sha256:3f3684e95763ac8d94ecf9f83927081d47e0a0a33e18daf0702f7589ad0b7843"
+  },
+  {
+    "name": "stage15_complete_e4f4ec5f74c9.py",
+    "asset_id": 807648566,
+    "size_bytes": 70589,
+    "digest": "sha256:e4f4ec5f74c9d44b698bf8880e82b12a50e5f5454c1a27818ad56a4db0f603d6"
+  },
+  {
+    "name": "stage15_config_1387fb2f1de8.json",
+    "asset_id": 807648589,
+    "size_bytes": 512,
+    "digest": "sha256:1387fb2f1de839d96bc807d05f144be9e2fe1d499c9d421d8e9944f8e3d01804"
+  },
+  {
+    "name": "stage15_protocol_5ac0fa8e11c2.json",
+    "asset_id": 807648895,
+    "size_bytes": 428,
+    "digest": "sha256:5ac0fa8e11c2110ed5c1355f8bda0bbadc13d8e82632f220b40d93b68f47dee3"
+  },
+  {
+    "name": "stage15_screening_decision_0aa5f40eb44a.json",
+    "asset_id": 807828540,
+    "size_bytes": 293,
+    "digest": "sha256:0aa5f40eb44ab8fd68e067a94c7f8295a9afea9640c2fe7695ad8a033df46b9d"
+  },
+  {
+    "name": "stage15_summary_21df936ac5cf.json",
+    "asset_id": 807829530,
+    "size_bytes": 1732,
+    "digest": "sha256:21df936ac5cf76aa294d6bcad48476b84359d611c25384007da176b8f979305e"
+  },
+  {
+    "name": "stage15_training_supervision_0d4a250388ff.npz",
+    "asset_id": 807648679,
+    "size_bytes": 829963,
+    "digest": "sha256:0d4a250388ff10fca95672ff975dd562538217523172c6601c324ad73b029e39"
+  },
+  {
+    "name": "standard_seed42_completed_3115c494f7aa.json",
+    "asset_id": 807690024,
+    "size_bytes": 2234,
+    "digest": "sha256:3115c494f7aa9b37da1b666d0405a8b9051996f307fd07c4c664f08c0b269903"
+  },
+  {
+    "name": "standard_seed42_model_4e9617f72c75.pt",
+    "asset_id": 807689027,
+    "size_bytes": 671872087,
+    "digest": "sha256:4e9617f72c75a1ce6ca8b305434feb561fc551b0834d7e8f38c59ad5c113a7e9"
+  },
+  {
+    "name": "standard_seed42_val_31fdd2918d87.npz",
+    "asset_id": 807689995,
+    "size_bytes": 114889,
+    "digest": "sha256:31fdd2918d87623f1e9510211a36c8b4765cf3140fc4811bdd92a1995de3f23b"
+  }
+]

@@ -1,0 +1,6 @@
+system,errors,false_neutral,missed_neutral,polarity_reversal,neutral_error_fraction
+locked_banglabert,342,175,145,22,0.935672514619883
+historical_prototype_family,318,130,161,27,0.9150943396226415
+matched_control_seed42,368,136,200,32,0.9130434782608695
+noise_aware_loss_seed42,364,136,201,27,0.9258241758241759
+full_seed42,359,132,199,28,0.9220055710306406

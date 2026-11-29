@@ -1,0 +1,48 @@
+{
+  "stage": 15,
+  "working_model_name": "RAS-Net",
+  "backbone": "csebuetnlp/banglabert_large",
+  "completed_runs": 4,
+  "training_samples": 9204,
+  "validation_samples": 1840,
+  "candidate": "full_seed42",
+  "candidate_macro_f1": 0.8066074548684196,
+  "matched_control_macro_f1": 0.8013019225022409,
+  "noise_aware_loss_macro_f1": 0.803890464811841,
+  "historical_best_macro_f1": 0.8287035909704495,
+  "delta_vs_control": 0.0053055323661787,
+  "delta_vs_loss_only": 0.00271699005657855,
+  "delta_vs_historical": -0.022096136102029984,
+  "primary_ci": [
+    -0.0038469637771059106,
+    0.01399775166740332
+  ],
+  "screening": {
+    "scores": {
+      "standard": 0.798251929196894,
+      "matched_control": 0.8013019225022409,
+      "noise_aware_loss": 0.803890464811841,
+      "full": 0.8066074548684196
+    },
+    "gain_vs_control": 0.0053055323661787,
+    "gain_vs_loss_only": 0.00271699005657855,
+    "confirmation_triggered": false
+  },
+  "decision": "SCREENING THRESHOLD NOT MET — STOP ARCHITECTURE SEARCH",
+  "architectural_novelty_verified": false,
+  "independent_superiority_established": false,
+  "human_verified_label_noise": false,
+  "internal_test_access": false,
+  "external_data_access": false,
+  "new_figures": 12,
+  "new_figure_files": 36,
+  "limitations": [
+    "Repeatedly examined development cohort.",
+    "OOF disagreement is a reliability proxy, not confirmed label noise.",
+    "Historical training recipes differ.",
+    "Screening is based on one seed unless the confirmation threshold is reached.",
+    "The full model combines reliability supervision and a changed gate direction.",
+    "McNemar tests paired correctness, not macro-F1.",
+    "Novelty and independent evaluation remain unverified."
+  ]
+}

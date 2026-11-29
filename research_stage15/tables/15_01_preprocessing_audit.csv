@@ -1,0 +1,7 @@
+split,class,samples,mean_words,median_words,latin_fraction,question_fraction,exclamation_fraction
+train,Negative,2577,7.798214978657353,6.0,0.0,0.0,0.0
+train,Neutral,3545,7.895345557122708,6.0,0.0,0.0,0.0
+train,Positive,3082,6.6340038935756,5.0,0.0,0.0,0.0
+validation,Negative,496,7.616935483870968,6.0,0.0,0.0,0.0
+validation,Neutral,733,8.017735334242838,6.0,0.0,0.0,0.0
+validation,Positive,611,6.76595744680851,5.0,0.0,0.0,0.0

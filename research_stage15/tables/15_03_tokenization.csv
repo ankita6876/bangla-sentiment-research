@@ -1,0 +1,3 @@
+split,samples,mean_retained_tokens,fraction_at_length_limit
+train,9204,8.454150199890137,0.0006518904701806605
+validation,1840,8.479348182678223,0.0010869564721360803

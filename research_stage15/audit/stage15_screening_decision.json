@@ -1,0 +1,11 @@
+{
+  "scores": {
+    "standard": 0.798251929196894,
+    "matched_control": 0.8013019225022409,
+    "noise_aware_loss": 0.803890464811841,
+    "full": 0.8066074548684196
+  },
+  "gain_vs_control": 0.0053055323661787,
+  "gain_vs_loss_only": 0.00271699005657855,
+  "confirmation_triggered": false
+}

@@ -1,0 +1,14 @@
+{
+  "primary_metric": "validation_macro_f1",
+  "primary_comparison": "full_vs_matched_control",
+  "screening_seed": 42,
+  "confirmation_rule": "Full model must exceed both matched control and noise-aware loss by at least 0.01 absolute validation macro-F1.",
+  "confirmation_seeds": [
+    123,
+    2026
+  ],
+  "test_access": false,
+  "external_access": false,
+  "human_verified_noise_labels": false,
+  "novelty_verified": false
+}
