@@ -1,0 +1,7 @@
+dataset,samples,class,class_samples,class_fraction,mapping_consistency
+SentNoB,13408,Negative,4671,0.34837410501193317,True
+SentNoB,13408,Neutral,3160,0.2356801909307876,True
+SentNoB,13408,Positive,5577,0.4159457040572792,True
+SentiGOLD,69983,Negative,27446,0.39218095823271365,True
+SentiGOLD,69983,Neutral,15156,0.21656688052812825,True
+SentiGOLD,69983,Positive,27381,0.39125216123915807,True

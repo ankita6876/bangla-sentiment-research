@@ -1,0 +1,7 @@
+dataset,system,archived_f1,recomputed_f1,verified
+BECS_internal_test,proposed_prototype_family,0.8042098751016079,0.8042098751016079,True
+BECS_internal_test,three_member_standard,0.8109095717368587,0.8109095717368587,True
+SentNoB,proposed_prototype_family,0.6018879453,0.6018879452662274,True
+SentNoB,three_member_standard,0.6018052209,0.6018052208612051,True
+SentiGOLD,proposed_prototype_family,0.6007477647,0.6007477647248852,True
+SentiGOLD,three_member_standard,0.6157338002,0.6157338002361459,True

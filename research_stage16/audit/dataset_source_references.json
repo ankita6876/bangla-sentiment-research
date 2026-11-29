@@ -1,0 +1,28 @@
+[
+  {
+    "dataset": "SentNoB",
+    "publication": "Islam et al., 2021",
+    "url": "https://aclanthology.org/2021.findings-emnlp.278/",
+    "dataset_documentation": "https://github.com/KhondokerIslam/SentNoB",
+    "expected_mapping": {
+      "0": "Neutral",
+      "1": "Positive",
+      "2": "Negative"
+    },
+    "original_samples": 15728
+  },
+  {
+    "dataset": "SentiGOLD",
+    "publication": "Islam et al., 2023",
+    "url": "https://arxiv.org/abs/2306.06147",
+    "dataset_documentation": "https://huggingface.co/datasets/SayedShaun/sentigold",
+    "expected_mapping": {
+      "SN": "Negative",
+      "WN": "Negative",
+      "NU": "Neutral",
+      "WP": "Positive",
+      "SP": "Positive"
+    },
+    "original_samples": 70000
+  }
+]
