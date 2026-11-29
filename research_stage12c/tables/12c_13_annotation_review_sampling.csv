@@ -1,0 +1,13 @@
+Label,review_stratum,samples
+Negative,high_confidence_error,30
+Negative,high_uncertainty,30
+Negative,neighbor_disagreement,30
+Negative,random_control,30
+Neutral,high_confidence_error,30
+Neutral,high_uncertainty,30
+Neutral,neighbor_disagreement,30
+Neutral,random_control,30
+Positive,high_confidence_error,30
+Positive,high_uncertainty,30
+Positive,neighbor_disagreement,30
+Positive,random_control,30

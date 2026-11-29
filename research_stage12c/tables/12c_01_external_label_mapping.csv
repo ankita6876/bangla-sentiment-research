@@ -1,0 +1,9 @@
+dataset,original_label,mapped_label,label_id,samples,verification_scope
+SentNoB,0,Neutral,1,3160,Archived mapping consistency
+SentNoB,1,Positive,2,5577,Archived mapping consistency
+SentNoB,2,Negative,0,4671,Archived mapping consistency
+SentiGOLD,NU,Neutral,1,15156,Archived mapping consistency
+SentiGOLD,SN,Negative,0,13767,Archived mapping consistency
+SentiGOLD,SP,Positive,2,15309,Archived mapping consistency
+SentiGOLD,WN,Negative,0,13679,Archived mapping consistency
+SentiGOLD,WP,Positive,2,12072,Archived mapping consistency

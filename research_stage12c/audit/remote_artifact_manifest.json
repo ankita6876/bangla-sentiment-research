@@ -1,0 +1,30 @@
+[
+  {
+    "asset_id": 807457414,
+    "name": "sentiment_stage12c_private_d4945964ed3c.zip",
+    "sha256": "d4945964ed3c828768edb43583b550326c5d8b559eb9b78a9becbbe50461af92",
+    "size_bytes": 2753624,
+    "verified": true
+  },
+  {
+    "asset_id": 807457457,
+    "name": "stage12c_training_diagnostics_88ef724ac140.npz",
+    "sha256": "88ef724ac1407e757cd15f02a6eb330ae3d7fc5a84cd735c38e170f7fcb286a2",
+    "size_bytes": 829515,
+    "verified": true
+  },
+  {
+    "asset_id": 807457492,
+    "name": "blinded_annotation_review_1524b3903ee6.csv",
+    "sha256": "1524b3903ee604ca375967f6d593d4a12de673edb1fbbb12bd4155ac9e22b034",
+    "size_bytes": 46267,
+    "verified": true
+  },
+  {
+    "asset_id": 807457518,
+    "name": "stage12c_complete_eac17085326c.py",
+    "sha256": "eac17085326cccbe03c18c6e7efe42ac9709fd73a2900fb2df0a893a3634dfc9",
+    "size_bytes": 53265,
+    "verified": true
+  }
+]

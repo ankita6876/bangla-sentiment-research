@@ -1,0 +1,47 @@
+{
+  "stage": "12C",
+  "raw_becs_rows": 15584,
+  "training_samples": 9204,
+  "validation_samples": 1840,
+  "excluded_conflicting_groups": 78,
+  "excluded_conflicting_rows": 774,
+  "oof_macro_f1": 0.7995833593156781,
+  "oof_samples": 9204,
+  "oof_errors": 1857,
+  "oof_false_neutral": 703,
+  "oof_missed_neutral": 989,
+  "oof_polarity_reversal": 165,
+  "annotation_review_samples": 360,
+  "human_verified_annotations": 0,
+  "external_mapping_status": [
+    {
+      "dataset": "SentNoB",
+      "archived_mapping_consistent": true,
+      "independent_annotation_documentation_verified": false
+    },
+    {
+      "dataset": "SentiGOLD",
+      "archived_mapping_consistent": true,
+      "independent_annotation_documentation_verified": false
+    }
+  ],
+  "new_figures": 11,
+  "new_figure_files": 33,
+  "new_training": false,
+  "new_gpu_inference": false,
+  "internal_test_texts_inspected": false,
+  "external_threshold_tuning": false,
+  "automatic_relabeling": false,
+  "automatic_training_sample_removal": false,
+  "architectural_novelty_verified": false,
+  "architectural_superiority_established": false,
+  "limitations": [
+    "Archived label mapping consistency is not independent verification of annotation guidelines.",
+    "Lexical association does not establish causal shortcut learning.",
+    "OOF disagreement does not establish annotation error.",
+    "Semantic ambiguity requires human review.",
+    "Previously opened evaluation cohorts are diagnostic, not untouched confirmation."
+  ],
+  "manual_saving_required": false,
+  "google_drive_used": false
+}
