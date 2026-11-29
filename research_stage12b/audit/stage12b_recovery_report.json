@@ -1,0 +1,14 @@
+{
+  "stage": "12B",
+  "previous_failure": "Object arrays cannot be loaded when allow_pickle=False",
+  "root_cause": "Legacy NumPy object-array identifiers",
+  "internal_archive": "internal_test_all_systems_aed293805942.npz",
+  "internal_archive_sha256": "aed2938059427facf3946fe7f76ac25da192458e00f395c0d65b9ec4071b103f",
+  "internal_archive_integrity_verified": true,
+  "external_prediction_files_preserved": 28,
+  "internal_samples": 1849,
+  "pickle_compatibility_restricted_to_verified_archive": true,
+  "prediction_values_changed": false,
+  "new_training": false,
+  "new_gpu_inference": false
+}

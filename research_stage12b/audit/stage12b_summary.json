@@ -1,0 +1,60 @@
+{
+  "stage": "12B",
+  "datasets": {
+    "SentNoB": 13408,
+    "SentiGOLD": 69983,
+    "BECS": 1849
+  },
+  "external_systems_per_dataset": 14,
+  "historical_results_reproduced": true,
+  "new_training": false,
+  "new_gpu_inference": false,
+  "internal_test_tuning": false,
+  "external_threshold_tuning": false,
+  "external_data_role": "diagnostic",
+  "architectural_superiority_established": false,
+  "architectural_novelty_verified": false,
+  "new_figures": 10,
+  "new_figure_files": 30,
+  "diagnostic_findings": [
+    {
+      "dataset": "BECS",
+      "neutral_error_fraction": 0.931129476584022,
+      "false_neutral": 153,
+      "missed_neutral": 185,
+      "polarity_reversal": 25,
+      "dominant_neutral_error": "missed_neutral",
+      "neutral_boundary_macro_f1": 0.805634757728432,
+      "forced_polarity_macro_f1": 0.942326764144946
+    },
+    {
+      "dataset": "SentNoB",
+      "neutral_error_fraction": 0.87347015627942,
+      "false_neutral": 3483,
+      "missed_neutral": 1156,
+      "polarity_reversal": 672,
+      "dominant_neutral_error": "false_neutral",
+      "neutral_boundary_macro_f1": 0.6040941765529062,
+      "forced_polarity_macro_f1": 0.8143984524129803
+    },
+    {
+      "dataset": "SentiGOLD",
+      "neutral_error_fraction": 0.9279154207603588,
+      "false_neutral": 23158,
+      "missed_neutral": 2909,
+      "polarity_reversal": 2025,
+      "dominant_neutral_error": "false_neutral",
+      "neutral_boundary_macro_f1": 0.5964418288378135,
+      "forced_polarity_macro_f1": 0.8411437712771053
+    }
+  ],
+  "limitations": [
+    "Prediction-level diagnostics cannot establish the semantic cause of neutral-class errors.",
+    "Different dataset annotation policies may contribute to measured domain shift.",
+    "Oracle performance uses ground truth and is not deployable performance.",
+    "Opened external cohorts cannot provide untouched confirmation for a method designed using these diagnostic findings."
+  ],
+  "manual_saving_required": false,
+  "google_drive_used": false,
+  "runtime_minutes": 2.643246571222941
+}

@@ -1,0 +1,4 @@
+dataset,neutral_error_fraction,false_neutral,missed_neutral,polarity_reversal,dominant_neutral_error,neutral_boundary_macro_f1,forced_polarity_macro_f1
+BECS,0.931129476584022,153,185,25,missed_neutral,0.805634757728432,0.942326764144946
+SentNoB,0.87347015627942,3483,1156,672,false_neutral,0.6040941765529062,0.8143984524129803
+SentiGOLD,0.9279154207603588,23158,2909,2025,false_neutral,0.5964418288378135,0.8411437712771053
