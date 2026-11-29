@@ -1,0 +1,63 @@
+{
+  "backbone": "csebuetnlp/banglabert",
+  "max_length": 96,
+  "epochs": 4,
+  "patience": 2,
+  "micro_batch_size": 16,
+  "gradient_accumulation": 2,
+  "evaluation_batch_size": 64,
+  "encoder_lr": 2e-05,
+  "head_lr": 0.0001,
+  "weight_decay": 0.01,
+  "warmup_fraction": 0.1,
+  "gradient_clip": 1.0,
+  "hidden_dim": 128,
+  "dropout": 0.15,
+  "auxiliary_weight": 0.15,
+  "prior_weight": 0.25,
+  "prior_tau": 1.0,
+  "bootstrap_replicates": 5000,
+  "selection_metric": "validation_macro_f1",
+  "training_dataset": "BECS_seed42_train",
+  "validation_dataset": "BECS_seed42_val",
+  "training_plan": [
+    [
+      "standard",
+      42
+    ],
+    [
+      "matched_control",
+      42
+    ],
+    [
+      "evidence_only",
+      42
+    ],
+    [
+      "full",
+      42
+    ],
+    [
+      "matched_control",
+      123
+    ],
+    [
+      "full",
+      123
+    ],
+    [
+      "matched_control",
+      2026
+    ],
+    [
+      "full",
+      2026
+    ]
+  ],
+  "hf_revision": "9ce791f330578f50da6bc52b54205166fb5d1c8c",
+  "training_prior": [
+    0.279986962190352,
+    0.38515862668405043,
+    0.33485441112559755
+  ]
+}

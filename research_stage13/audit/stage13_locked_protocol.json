@@ -1,0 +1,53 @@
+{
+  "working_model_name": "Contextual Sentiment Evidence Network",
+  "abbreviation": "CSE-Net",
+  "primary_development_endpoint": "validation_macro_f1",
+  "primary_comparison": "full versus matched_control",
+  "secondary_comparison": "full versus standard",
+  "ablation": "full versus evidence_only",
+  "fixed_seeds": [
+    42,
+    123,
+    2026
+  ],
+  "fixed_training_plan": [
+    [
+      "standard",
+      42
+    ],
+    [
+      "matched_control",
+      42
+    ],
+    [
+      "evidence_only",
+      42
+    ],
+    [
+      "full",
+      42
+    ],
+    [
+      "matched_control",
+      123
+    ],
+    [
+      "full",
+      123
+    ],
+    [
+      "matched_control",
+      2026
+    ],
+    [
+      "full",
+      2026
+    ]
+  ],
+  "ensemble_rule": "uniform arithmetic mean of probabilities",
+  "external_label_tuning": false,
+  "internal_test_access": false,
+  "human_relabeling": false,
+  "architectural_novelty_verified": false,
+  "independent_confirmation_pending": true
+}
