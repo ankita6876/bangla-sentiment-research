@@ -1,0 +1,50 @@
+{
+  "working_method": "Boundary Intervention and Consistency Learning",
+  "working_name": "BICL-Net",
+  "novelty_verified": false,
+  "backbone": "csebuetnlp/banglabert",
+  "primary_metric": "macro_f1",
+  "secondary_metrics": [
+    "neutral_f1",
+    "negative_f1",
+    "positive_f1",
+    "accuracy",
+    "ece",
+    "nll",
+    "brier"
+  ],
+  "experiments": {
+    "E1": "Standard classification",
+    "E2": "Conventional augmentation control",
+    "E3": "Counterfactual augmentation with CE",
+    "E4": "Counterfactual CE plus boundary loss",
+    "E5": "Counterfactual CE plus consistency loss",
+    "E6": "Full proposed BICL framework"
+  },
+  "controls": [
+    "Identical backbone initialization policy",
+    "Matched optimizer update budgets",
+    "Identical counterfactual pool for E3-E6",
+    "Comparable augmentation exposure",
+    "Training-only intervention generation",
+    "No external-label model selection"
+  ],
+  "screening_seed": 42,
+  "confirmation_seeds": [
+    123,
+    2026
+  ],
+  "target_absolute_macro_f1_gain": 0.01,
+  "aspirational_macro_f1": [
+    0.84,
+    0.88
+  ],
+  "confirmation_requires": [
+    "Human annotation quality gate",
+    "Verified literature distinction",
+    "Advantage over augmentation-only control",
+    "Multi-seed confirmation",
+    "Fresh independent evaluation"
+  ],
+  "training_authorized": false
+}

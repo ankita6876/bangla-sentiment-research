@@ -1,0 +1,33 @@
+{
+  "stage": "20-21",
+  "working_method": "BICL-Net",
+  "training_samples": 9204,
+  "eligible_source_samples": 974,
+  "generated_candidates": 2408,
+  "structural_pass": 1826,
+  "automatically_screened_candidates": 1816,
+  "unique_candidate_sources": 862,
+  "review_candidates": 329,
+  "human_verified_candidates": 0,
+  "authorized_training_candidates": 0,
+  "heldout_exact_overlap": 0,
+  "heldout_near_duplicate_audit": false,
+  "heldout_text_access": false,
+  "heldout_label_access": false,
+  "external_access": false,
+  "new_training": false,
+  "novelty_verified": false,
+  "new_figures": 8,
+  "new_figure_files": 24,
+  "decision": "CANDIDATE CONSTRUCTION COMPLETE — QUALITY VERIFICATION REQUIRED",
+  "limitations": [
+    "Hand-authored lexicon is provisional.",
+    "Lexical substitutions can alter meaning beyond sentiment.",
+    "Evidence removal does not guarantee neutrality.",
+    "Preservation edits can change intensity.",
+    "Lexical similarity is not semantic validation.",
+    "No independent human annotation completed.",
+    "Exact held-out identity exclusion is not a near-duplicate audit.",
+    "Architecture and objective novelty remain unverified."
+  ]
+}

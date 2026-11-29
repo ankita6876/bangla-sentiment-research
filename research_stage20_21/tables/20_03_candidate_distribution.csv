@@ -1,0 +1,4 @@
+intervention,generated,structural_pass,automatic_pass,acceptance_fraction,unique_source_samples,mean_lexical_similarity,human_verified
+polarity_reversal,974,869,859,0.8819301848049281,859,0.77369353230674,0
+evidence_removal,974,611,611,0.6273100616016427,611,0.8384813623420541,0
+sentiment_preservation,460,346,346,0.7521739130434782,346,0.83127371992679,0

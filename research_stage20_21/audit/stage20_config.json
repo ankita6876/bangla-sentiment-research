@@ -1,0 +1,14 @@
+{
+  "seed": 42,
+  "minimum_words": 3,
+  "maximum_words": 60,
+  "minimum_context_words": 2,
+  "minimum_lexical_similarity": 0.35,
+  "maximum_lexical_similarity": 0.995,
+  "minimum_preservation_similarity": 0.45,
+  "review_samples_per_intervention": 120,
+  "human_verification_required": true,
+  "automatic_training_authorization": false,
+  "test_access": false,
+  "external_access": false
+}
