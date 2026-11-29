@@ -60,6 +60,12 @@
     "digest": "sha256:d2ef4c5479a4d05ae4415ae3bc71e59dcd0486a2e6d86e0b67c2a9151c2ffa55"
   },
   {
+    "name": "sentiment_stage15_private_f8d839a68d88.zip",
+    "asset_id": 807855952,
+    "size_bytes": 4531871,
+    "digest": "sha256:f8d839a68d88f77565f4d09783a65e9b17352ed97d373efdc4f8c8301a8d7d0f"
+  },
+  {
     "name": "stage15_aligned_predictions_6a520d948da0.npz",
     "asset_id": 807829430,
     "size_bytes": 520140,
@@ -88,6 +94,12 @@
     "asset_id": 807648895,
     "size_bytes": 428,
     "digest": "sha256:5ac0fa8e11c2110ed5c1355f8bda0bbadc13d8e82632f220b40d93b68f47dee3"
+  },
+  {
+    "name": "stage15_remote_manifest_6793d9739948.json",
+    "asset_id": 807829644,
+    "size_bytes": 4318,
+    "digest": "sha256:6793d97399487f2b97499f63173fb6e72a1eab9929a79892322c4aef2520d7d6"
   },
   {
     "name": "stage15_screening_decision_0aa5f40eb44a.json",
