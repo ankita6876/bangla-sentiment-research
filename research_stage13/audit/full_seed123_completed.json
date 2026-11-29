@@ -1,0 +1,66 @@
+{
+  "mode": "full",
+  "seed": 123,
+  "name": "full_seed123",
+  "configuration_sha256": "4383bb2bf59cafeabbaebdfef641768276a81624f5a9ce9c065b0e170e837e99",
+  "source_sha256": "0342d60a1e8b254f81a61f48b7e0794bf66a224ee425197c77e6f746d63586a6",
+  "backbone": "csebuetnlp/banglabert",
+  "hf_revision": "9ce791f330578f50da6bc52b54205166fb5d1c8c",
+  "best_epoch": 4,
+  "best_training_validation_f1": 0.8181935323723629,
+  "metrics": {
+    "accuracy": 0.8168478260869565,
+    "macro_f1": 0.8181935323723629,
+    "macro_precision": 0.8160446803650374,
+    "macro_recall": 0.8211054751670291,
+    "nll": 0.6032626807980499,
+    "brier": 0.29944867371633527,
+    "ece": 0.11402237067487864
+  },
+  "total_parameters": 110522382,
+  "encoder_parameters": 110026752,
+  "head_parameters": 495630,
+  "checkpoint_dtype": "FP16",
+  "checkpoint_sha256": "feaf577292811d3b79c8110b9b00f657c7dacc635e0f15b433164c3fbeb4ab54",
+  "prediction_sha256": "bc7d80954063ff442836a63de0b95d37280786ed61363808916a4857668c23bb",
+  "checkpoint_size_bytes": 221122546,
+  "runtime_minutes": 3.938340429464976,
+  "history": [
+    {
+      "mode": "full",
+      "seed": 123,
+      "epoch": 1,
+      "training_loss": 0.831394664842841,
+      "validation_macro_f1": 0.7993144283506486,
+      "validation_accuracy": 0.7978260869565217,
+      "epoch_minutes": 0.9649360060691834
+    },
+    {
+      "mode": "full",
+      "seed": 123,
+      "epoch": 2,
+      "training_loss": 0.48077804227074245,
+      "validation_macro_f1": 0.8114135155055386,
+      "validation_accuracy": 0.8103260869565218,
+      "epoch_minutes": 0.951120936870575
+    },
+    {
+      "mode": "full",
+      "seed": 123,
+      "epoch": 3,
+      "training_loss": 0.3196540989988734,
+      "validation_macro_f1": 0.8131144615073796,
+      "validation_accuracy": 0.8119565217391305,
+      "epoch_minutes": 0.9535664955774943
+    },
+    {
+      "mode": "full",
+      "seed": 123,
+      "epoch": 4,
+      "training_loss": 0.21491493331976738,
+      "validation_macro_f1": 0.8181935323723629,
+      "validation_accuracy": 0.8168478260869565,
+      "epoch_minutes": 0.9555840730667114
+    }
+  ]
+}
