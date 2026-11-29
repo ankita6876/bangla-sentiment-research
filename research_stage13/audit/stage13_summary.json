@@ -1,0 +1,47 @@
+{
+  "stage": 13,
+  "model": "CSE-Net",
+  "training_runs_completed": 8,
+  "training_samples": 9204,
+  "validation_samples": 1840,
+  "full_ensemble_macro_f1": 0.8167073530745174,
+  "matched_control_ensemble_macro_f1": 0.8180542989146605,
+  "historical_best_validation_macro_f1": 0.8287035909704495,
+  "delta_vs_matched_control": -0.0013469458401431655,
+  "delta_vs_historical_best": -0.011996237895932182,
+  "primary_bootstrap_ci": [
+    -0.005912523977269718,
+    0.003128407192720476
+  ],
+  "seedwise_differences": [
+    {
+      "seed": 42,
+      "delta_macro_f1": 0.0038868241592572295
+    },
+    {
+      "seed": 123,
+      "delta_macro_f1": 0.004303809565148309
+    },
+    {
+      "seed": 2026,
+      "delta_macro_f1": -0.002020284249298232
+    }
+  ],
+  "exact_parameter_matching": true,
+  "new_figures": 13,
+  "new_figure_files": 39,
+  "external_data_used": false,
+  "internal_test_used": false,
+  "human_relabeling_used": false,
+  "architectural_novelty_verified": false,
+  "independent_superiority_established": false,
+  "decision": "NO ADVANTAGE OVER MATCHED CONTROL",
+  "limitations": [
+    "Repeatedly examined validation cohort.",
+    "Evidence channels have sentence-level supervision, not verified token-level sentiment annotations.",
+    "The full-versus-evidence-only comparison isolates the additional prior objective only at seed 42.",
+    "The evidence-only versus matched-control comparison changes structured composition and auxiliary supervision jointly.",
+    "Class-prior robustness is a hypothesis until independently evaluated.",
+    "Prior-art and annotation-documentation verification remain pending."
+  ]
+}

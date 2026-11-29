@@ -1,0 +1,205 @@
+[
+  {
+    "name": "evidence_only_seed42_completed_3c0b5b39f711.json",
+    "asset_id": 807517677,
+    "size_bytes": 2161,
+    "digest": "sha256:3c0b5b39f71172e04b448ca3b2e105e968da641985b1b3fb9d0bc68f1165691c",
+    "verified_digest_present": true
+  },
+  {
+    "name": "evidence_only_seed42_model_28cc1bddc9dc.pt",
+    "asset_id": 807517420,
+    "size_bytes": 221124522,
+    "digest": "sha256:28cc1bddc9dc1928218070d92aea70a2102f170b8c13e887e52ca5c91a94c57f",
+    "verified_digest_present": true
+  },
+  {
+    "name": "evidence_only_seed42_val_0e2b4899280f.npz",
+    "asset_id": 807517642,
+    "size_bytes": 174004,
+    "digest": "sha256:0e2b4899280fbbed553d27c7089e2704e0e0713c77106e8836f4db8b08a517a5",
+    "verified_digest_present": true
+  },
+  {
+    "name": "full_seed123_completed_2d35e3092602.json",
+    "asset_id": 807549880,
+    "size_bytes": 2111,
+    "digest": "sha256:2d35e30926025320b40a37a40af56603985e3f03fc484884ba1b228d576660ee",
+    "verified_digest_present": true
+  },
+  {
+    "name": "full_seed123_model_feaf57729281.pt",
+    "asset_id": 807549414,
+    "size_bytes": 221122546,
+    "digest": "sha256:feaf577292811d3b79c8110b9b00f657c7dacc635e0f15b433164c3fbeb4ab54",
+    "verified_digest_present": true
+  },
+  {
+    "name": "full_seed123_val_bc7d80954063.npz",
+    "asset_id": 807549760,
+    "size_bytes": 172512,
+    "digest": "sha256:bc7d80954063ff442836a63de0b95d37280786ed61363808916a4857668c23bb",
+    "verified_digest_present": true
+  },
+  {
+    "name": "full_seed2026_completed_3ce756f966ed.json",
+    "asset_id": 807577242,
+    "size_bytes": 2118,
+    "digest": "sha256:3ce756f966ed4216e461b4221b99533bb390cc61e3c661c8c0fbba9d2439a7ae",
+    "verified_digest_present": true
+  },
+  {
+    "name": "full_seed2026_model_793415897dd8.pt",
+    "asset_id": 807576769,
+    "size_bytes": 221122785,
+    "digest": "sha256:793415897dd898609f15e1e9a4b38f29eaf0bf0fcf12fce20516958a94921af3",
+    "verified_digest_present": true
+  },
+  {
+    "name": "full_seed2026_val_3869146e8e96.npz",
+    "asset_id": 807577205,
+    "size_bytes": 172954,
+    "digest": "sha256:3869146e8e9664fde578a2eaa87548d196a55a87e14cdfca795b5ac577e303f6",
+    "verified_digest_present": true
+  },
+  {
+    "name": "full_seed42_completed_06a0ea35b405.json",
+    "asset_id": 807528451,
+    "size_bytes": 2078,
+    "digest": "sha256:06a0ea35b405c0a7f528de5a6ce54cd6287dd4c9ea7f6c9f5dac58e250666165",
+    "verified_digest_present": true
+  },
+  {
+    "name": "full_seed42_model_8dc1ffbf329b.pt",
+    "asset_id": 807528151,
+    "size_bytes": 221122307,
+    "digest": "sha256:8dc1ffbf329be9b1bfaf379bd3c86cb322947f2c5d7cb6644661aebf94534031",
+    "verified_digest_present": true
+  },
+  {
+    "name": "full_seed42_val_0c261410c173.npz",
+    "asset_id": 807528411,
+    "size_bytes": 173959,
+    "digest": "sha256:0c261410c173e14d4af23b62436b5b93b58ca1b1bd2ac4b4a3c2cfbc94fd6df1",
+    "verified_digest_present": true
+  },
+  {
+    "name": "matched_control_seed123_completed_9a6bcc071115.json",
+    "asset_id": 807538505,
+    "size_bytes": 2153,
+    "digest": "sha256:9a6bcc07111521114db883d5bf81e786d0fb48b404359584cbc91a414e5d70ea",
+    "verified_digest_present": true
+  },
+  {
+    "name": "matched_control_seed123_model_2eabd794e51c.pt",
+    "asset_id": 807538142,
+    "size_bytes": 221125239,
+    "digest": "sha256:2eabd794e51c8f0ca6a2642381d56f2cd57e7fefd411cc4664c153ccd45996e5",
+    "verified_digest_present": true
+  },
+  {
+    "name": "matched_control_seed123_val_c4836527d375.npz",
+    "asset_id": 807538467,
+    "size_bytes": 165938,
+    "digest": "sha256:c4836527d37547980ec88cb7f2a2413b4bd1018f7021f83011eae0aad7e33fa1",
+    "verified_digest_present": true
+  },
+  {
+    "name": "matched_control_seed2026_completed_725c72be3c24.json",
+    "asset_id": 807563967,
+    "size_bytes": 2156,
+    "digest": "sha256:725c72be3c24ec17c704a77a4e2159af69f7c8edc31565ff432fdfcae62275ef",
+    "verified_digest_present": true
+  },
+  {
+    "name": "matched_control_seed2026_model_2d770262086a.pt",
+    "asset_id": 807563331,
+    "size_bytes": 221125478,
+    "digest": "sha256:2d770262086a0299429c25e02a089911bee689718940b72ea3153c6a340a7a95",
+    "verified_digest_present": true
+  },
+  {
+    "name": "matched_control_seed2026_val_8e14c6514b52.npz",
+    "asset_id": 807563908,
+    "size_bytes": 166563,
+    "digest": "sha256:8e14c6514b522ea5c842baf2ea27103ddc5dba992575f0ef733aa78b57cd1433",
+    "verified_digest_present": true
+  },
+  {
+    "name": "matched_control_seed42_completed_2b7d0a17154b.json",
+    "asset_id": 807507656,
+    "size_bytes": 2175,
+    "digest": "sha256:2b7d0a17154be33712c4f8d324b47b21f90e992c66ce92095eebdc84a6e9c67d",
+    "verified_digest_present": true
+  },
+  {
+    "name": "matched_control_seed42_model_50c47dfb9a29.pt",
+    "asset_id": 807507360,
+    "size_bytes": 221125000,
+    "digest": "sha256:50c47dfb9a29898448eb560d742ce174cbda4da060177f3397263b4d3ebc2fd7",
+    "verified_digest_present": true
+  },
+  {
+    "name": "matched_control_seed42_val_1474c96bea69.npz",
+    "asset_id": 807507631,
+    "size_bytes": 167177,
+    "digest": "sha256:1474c96bea693cba27f7b458c058cb61384ba4f5de1ba3c5507d7a7bd61fce38",
+    "verified_digest_present": true
+  },
+  {
+    "name": "sentiment_stage13_compact_0942ab3c0c1c.zip",
+    "asset_id": 807579380,
+    "size_bytes": 4590058,
+    "digest": "sha256:0942ab3c0c1c783adecf9dabb3feb5bf31ad957ce722dfaf8e025520bd35838f",
+    "verified_digest_present": true
+  },
+  {
+    "name": "stage13_all_validation_67427f382c4b.npz",
+    "asset_id": 807579247,
+    "size_bytes": 511710,
+    "digest": "sha256:67427f382c4b216967b84b54664ae957aed2eb271dd79697c6a9f1061c6154f7",
+    "verified_digest_present": true
+  },
+  {
+    "name": "stage13_bootstrap_55a722cb2670.npz",
+    "asset_id": 807579286,
+    "size_bytes": 179421,
+    "digest": "sha256:55a722cb2670a2111e3ae66182006fad64181f598f3babb10a747e46efae4c10",
+    "verified_digest_present": true
+  },
+  {
+    "name": "stage13_complete_0342d60a1e8b.py",
+    "asset_id": 807487225,
+    "size_bytes": 80706,
+    "digest": "sha256:0342d60a1e8b254f81a61f48b7e0794bf66a224ee425197c77e6f746d63586a6",
+    "verified_digest_present": true
+  },
+  {
+    "name": "stage13_config_69b545ff2a1a.json",
+    "asset_id": 807579320,
+    "size_bytes": 1098,
+    "digest": "sha256:69b545ff2a1a7908ea499e4f9e0963cac54ae61dd4092ca083d258777eadf735",
+    "verified_digest_present": true
+  },
+  {
+    "name": "standard_seed42_completed_b21e160644e5.json",
+    "asset_id": 807497628,
+    "size_bytes": 2130,
+    "digest": "sha256:b21e160644e591d0e981c13b1ddf98d0fca8dd289f692fd3608452a25d79ea68",
+    "verified_digest_present": true
+  },
+  {
+    "name": "standard_seed42_model_cbd853de3fa2.pt",
+    "asset_id": 807497316,
+    "size_bytes": 220517591,
+    "digest": "sha256:cbd853de3fa23b4ad0c757fa9e49b61dfdfb4a219c5bcb0a086606d526d81a71",
+    "verified_digest_present": true
+  },
+  {
+    "name": "standard_seed42_val_b279acd045f9.npz",
+    "asset_id": 807497567,
+    "size_bytes": 149156,
+    "digest": "sha256:b279acd045f9f25c71f0f255678f31af66d2e016b9488d4485137960500dcd59",
+    "verified_digest_present": true
+  }
+]
