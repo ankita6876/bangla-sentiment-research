@@ -1,0 +1,10 @@
+criterion,count
+Human-approved,24
+Repeated rewrite,4
+Identity edit,0
+Held-out exact,0
+Previous candidate exact,0
+Existing training exact,0
+Held-out near duplicate,0
+Zero features,0
+Eligible new rewrites,20

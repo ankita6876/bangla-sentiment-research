@@ -1,0 +1,10 @@
+source,target,pairs
+Negative,Negative,22
+Negative,Neutral,12
+Negative,Positive,37
+Neutral,Negative,0
+Neutral,Neutral,0
+Neutral,Positive,0
+Positive,Negative,34
+Positive,Neutral,21
+Positive,Positive,51

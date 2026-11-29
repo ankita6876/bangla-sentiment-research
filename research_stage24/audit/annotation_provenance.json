@@ -1,0 +1,9 @@
+{
+  "generation": "AI-assisted neutral reconstruction",
+  "rewrite_verification": "manual human review",
+  "verification_confirmed_by_user": true,
+  "independent_second_reviewer": false,
+  "rewrite_review_file_sha256": "f82584064a53bf216b5d58fdc0a9c98c37da17334f3571d820a2d445d9669ab2",
+  "new_grammar_scores_available": false,
+  "annotation_scope": "neutrality, grammaticality, context and factual preservation"
+}
