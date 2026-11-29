@@ -11,3 +11,6 @@ figure,format,path,sha256,caption
 13_04_training_convergence,png,figures/png/13_04_training_convergence.png,6a7bbf67ee7f9c16331708d314f702a1997976f83e5a6da3f4f8da9e5ee7d39f,Training objective trajectories. Absolute loss magnitudes are not directly comparable across different objective formulations.
 13_04_training_convergence,pdf,figures/pdf/13_04_training_convergence.pdf,339d26c03abc359cdd1c0eff9cab9da45b799e9a4761d60f8d6fbf20266085a8,Training objective trajectories. Absolute loss magnitudes are not directly comparable across different objective formulations.
 13_04_training_convergence,svg,figures/svg/13_04_training_convergence.svg,38aab6a4f433426b61be27c1566ab1c1fb43aecaa0a0020d2442670f49a6d277,Training objective trajectories. Absolute loss magnitudes are not directly comparable across different objective formulations.
+13_05_classwise_f1,png,figures/png/13_05_classwise_f1.png,415335afa4a7270e648b6d4805d274c54dd78745f5ae71518b62b9b92473109f,Classwise validation F1 of the three-seed ensembles.
+13_05_classwise_f1,pdf,figures/pdf/13_05_classwise_f1.pdf,c08b803e35efcbde16857453541f1cc43e5cab238bcaee8886889505790eb7d5,Classwise validation F1 of the three-seed ensembles.
+13_05_classwise_f1,svg,figures/svg/13_05_classwise_f1.svg,c45d5c912a9b3d09e4d9d6631887e69dc72bd506490d5c604bf172f425b7106b,Classwise validation F1 of the three-seed ensembles.
