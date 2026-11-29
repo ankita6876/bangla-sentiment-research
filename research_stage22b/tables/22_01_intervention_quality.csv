@@ -1,0 +1,4 @@
+intervention,reviewed,source_agreement,target_agreement,grammar_pass,context_pass,clarity_pass,preliminary_pass,strict_pass,strict_pass_rate,wilson_lower,wilson_upper,mean_grammar
+polarity_reversal,120,118,76,106,120,83,76,71,0.5916666666666667,0.5022078316314181,0.6754386545251533,4.4
+evidence_removal,120,117,15,30,45,68,30,13,0.10833333333333334,0.06441141154173535,0.17655360215291446,2.808333333333333
+sentiment_preservation,89,87,87,75,89,87,73,73,0.8202247191011236,0.7277487805465468,0.8862010725043941,4.49438202247191

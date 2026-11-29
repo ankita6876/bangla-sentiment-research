@@ -1,0 +1,49 @@
+{
+  "method": "Boundary Intervention and Consistency Learning",
+  "working_name": "BICL-Net",
+  "backbone": "csebuetnlp/banglabert",
+  "annotation_policy": "single_human_review",
+  "novelty_verified": false,
+  "independent_second_review": false,
+  "verified_pairs": 157,
+  "neutral_targets": 13,
+  "loss": {
+    "original_classification": "CrossEntropy(logits_original, y_original)",
+    "counterfactual_classification": "WeightedCrossEntropy(logits_counterfactual, y_counterfactual)",
+    "boundary_intervention": "Weighted mean of two directional margin-ranking hinge losses for verified label-changing pairs",
+    "consistency": "Weighted Jensen-Shannon divergence for verified label-preserving pairs",
+    "total": "L_original + alpha*L_counterfactual + lambda_b*L_boundary + lambda_c*L_consistency",
+    "alpha": 1.0,
+    "lambda_b": 0.2,
+    "lambda_c": 0.1,
+    "margin": 0.5,
+    "status": "provisional_not_optimized"
+  },
+  "experiments": {
+    "E1": "Standard BanglaBERT",
+    "E2": "Conventional augmentation",
+    "E3": "Verified counterfactual CE",
+    "E4": "Counterfactual CE plus boundary",
+    "E5": "Counterfactual CE plus consistency",
+    "E6": "Full BICL"
+  },
+  "controls": {
+    "same_backbone": true,
+    "matched_optimizer_updates": true,
+    "same_verified_pairs_E3_to_E6": true,
+    "same_pair_weights_E3_to_E6": true,
+    "external_label_selection": false
+  },
+  "pilot_minimum_pairs": 100,
+  "pilot_minimum_neutral_targets": 30,
+  "pilot_minimum_reversals": 30,
+  "pilot_minimum_preservation": 30,
+  "screening_seed": 42,
+  "confirmation_seeds": [
+    123,
+    2026
+  ],
+  "screening_target_gain": 0.01,
+  "new_training": false,
+  "pilot_quantity_gate_pass": false
+}

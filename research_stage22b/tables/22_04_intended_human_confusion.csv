@@ -1,0 +1,5 @@
+intended_label,Negative,Neutral,Positive,Ambiguous
+Negative,66,0,1,22
+Neutral,28,15,25,52
+Positive,7,0,97,16
+Ambiguous,0,0,0,0
