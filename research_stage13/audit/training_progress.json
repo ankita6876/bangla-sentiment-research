@@ -1,5 +1,5 @@
 {
-  "completed_runs": 1,
+  "completed_runs": 2,
   "planned_runs": 8,
   "results": [
     {
@@ -65,6 +65,72 @@
           "validation_macro_f1": 0.8099927752338765,
           "validation_accuracy": 0.8081521739130435,
           "epoch_minutes": 0.9182547012964885
+        }
+      ]
+    },
+    {
+      "mode": "matched_control",
+      "seed": 42,
+      "name": "matched_control_seed42",
+      "configuration_sha256": "4383bb2bf59cafeabbaebdfef641768276a81624f5a9ce9c065b0e170e837e99",
+      "source_sha256": "0342d60a1e8b254f81a61f48b7e0794bf66a224ee425197c77e6f746d63586a6",
+      "backbone": "csebuetnlp/banglabert",
+      "hf_revision": "9ce791f330578f50da6bc52b54205166fb5d1c8c",
+      "best_epoch": 2,
+      "best_training_validation_f1": 0.8103507392443817,
+      "metrics": {
+        "accuracy": 0.808695652173913,
+        "macro_f1": 0.8091843407153078,
+        "macro_precision": 0.8192623282634544,
+        "macro_recall": 0.8036175148991295,
+        "nll": 0.48787431719370133,
+        "brier": 0.27481516959081975,
+        "ece": 0.059019159547323057
+      },
+      "total_parameters": 110522382,
+      "encoder_parameters": 110026752,
+      "head_parameters": 495630,
+      "checkpoint_dtype": "FP16",
+      "checkpoint_sha256": "50c47dfb9a29898448eb560d742ce174cbda4da060177f3397263b4d3ebc2fd7",
+      "prediction_sha256": "1474c96bea693cba27f7b458c058cb61384ba4f5de1ba3c5507d7a7bd61fce38",
+      "checkpoint_size_bytes": 221125000,
+      "runtime_minutes": 3.9058085044225055,
+      "history": [
+        {
+          "mode": "matched_control",
+          "seed": 42,
+          "epoch": 1,
+          "training_loss": 0.8216462268201438,
+          "validation_macro_f1": 0.7767777021368559,
+          "validation_accuracy": 0.7766304347826087,
+          "epoch_minutes": 0.9713929971059163
+        },
+        {
+          "mode": "matched_control",
+          "seed": 42,
+          "epoch": 2,
+          "training_loss": 0.4854375185628706,
+          "validation_macro_f1": 0.8103507392443817,
+          "validation_accuracy": 0.8097826086956522,
+          "epoch_minutes": 0.9430619001388549
+        },
+        {
+          "mode": "matched_control",
+          "seed": 42,
+          "epoch": 3,
+          "training_loss": 0.33132667750806616,
+          "validation_macro_f1": 0.8079787030695261,
+          "validation_accuracy": 0.8065217391304348,
+          "epoch_minutes": 0.9456886490186055
+        },
+        {
+          "mode": "matched_control",
+          "seed": 42,
+          "epoch": 4,
+          "training_loss": 0.21945874517648337,
+          "validation_macro_f1": 0.8102763358098932,
+          "validation_accuracy": 0.8081521739130435,
+          "epoch_minutes": 0.9512098868687947
         }
       ]
     }
