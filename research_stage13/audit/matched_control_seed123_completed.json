@@ -1,0 +1,66 @@
+{
+  "mode": "matched_control",
+  "seed": 123,
+  "name": "matched_control_seed123",
+  "configuration_sha256": "4383bb2bf59cafeabbaebdfef641768276a81624f5a9ce9c065b0e170e837e99",
+  "source_sha256": "0342d60a1e8b254f81a61f48b7e0794bf66a224ee425197c77e6f746d63586a6",
+  "backbone": "csebuetnlp/banglabert",
+  "hf_revision": "9ce791f330578f50da6bc52b54205166fb5d1c8c",
+  "best_epoch": 4,
+  "best_training_validation_f1": 0.8138897228072146,
+  "metrics": {
+    "accuracy": 0.8125,
+    "macro_f1": 0.8138897228072146,
+    "macro_precision": 0.8116228611989141,
+    "macro_recall": 0.8170328761850872,
+    "nll": 0.5923069103776187,
+    "brier": 0.3012201830421732,
+    "ece": 0.11557769396888007
+  },
+  "total_parameters": 110522382,
+  "encoder_parameters": 110026752,
+  "head_parameters": 495630,
+  "checkpoint_dtype": "FP16",
+  "checkpoint_sha256": "2eabd794e51c8f0ca6a2642381d56f2cd57e7fefd411cc4664c153ccd45996e5",
+  "prediction_sha256": "c4836527d37547980ec88cb7f2a2413b4bd1018f7021f83011eae0aad7e33fa1",
+  "checkpoint_size_bytes": 221125239,
+  "runtime_minutes": 3.8821001847585044,
+  "history": [
+    {
+      "mode": "matched_control",
+      "seed": 123,
+      "epoch": 1,
+      "training_loss": 0.8503596338563668,
+      "validation_macro_f1": 0.7986683020074276,
+      "validation_accuracy": 0.7972826086956522,
+      "epoch_minutes": 0.9557845195134481
+    },
+    {
+      "mode": "matched_control",
+      "seed": 123,
+      "epoch": 2,
+      "training_loss": 0.4894972033912024,
+      "validation_macro_f1": 0.8133147989957661,
+      "validation_accuracy": 0.8119565217391305,
+      "epoch_minutes": 0.9391159454981486
+    },
+    {
+      "mode": "matched_control",
+      "seed": 123,
+      "epoch": 3,
+      "training_loss": 0.3260127403026609,
+      "validation_macro_f1": 0.8125349015569109,
+      "validation_accuracy": 0.8108695652173913,
+      "epoch_minutes": 0.9456151247024536
+    },
+    {
+      "mode": "matched_control",
+      "seed": 123,
+      "epoch": 4,
+      "training_loss": 0.2207317193537005,
+      "validation_macro_f1": 0.8138897228072146,
+      "validation_accuracy": 0.8125,
+      "epoch_minutes": 0.9453307191530863
+    }
+  ]
+}
