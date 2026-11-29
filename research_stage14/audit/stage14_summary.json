@@ -1,0 +1,58 @@
+{
+  "stage": 14,
+  "model": "CSE-Net",
+  "completed_training_runs": 8,
+  "validation_samples": 1840,
+  "csenet_ensemble_macro_f1": 0.8167073530745174,
+  "matched_control_macro_f1": 0.8180542989146605,
+  "historical_best_macro_f1": 0.8287035909704495,
+  "delta_vs_control": -0.0013469458401431655,
+  "delta_vs_historical": -0.011996237895932182,
+  "primary_ci": [
+    -0.005912523977269718,
+    0.003128407192720476
+  ],
+  "historical_comparison_ci": [
+    -0.023355693053466138,
+    -0.0012215051217297375
+  ],
+  "all_three_seed_deltas_positive": false,
+  "seedwise_results": [
+    {
+      "seed": 42,
+      "csenet": 0.813071164874565,
+      "matched_control": 0.8091843407153078,
+      "delta": 0.0038868241592572295
+    },
+    {
+      "seed": 123,
+      "csenet": 0.8181935323723629,
+      "matched_control": 0.8138897228072146,
+      "delta": 0.004303809565148309
+    },
+    {
+      "seed": 2026,
+      "csenet": 0.8121372242688549,
+      "matched_control": 0.8141575085181532,
+      "delta": -0.002020284249298232
+    }
+  ],
+  "decision": "NO ADVANTAGE OVER MATCHED CONTROL",
+  "remote_checkpoint_metadata_verified": true,
+  "prediction_bytes_verified": true,
+  "fresh_checkpoint_inference": false,
+  "new_training": false,
+  "internal_test_access": false,
+  "external_data_access": false,
+  "architectural_novelty_verified": false,
+  "independent_superiority_established": false,
+  "new_figures": 8,
+  "new_figure_files": 24,
+  "limitations": [
+    "Repeatedly examined validation cohort.",
+    "Historical training recipes differ.",
+    "Checkpoint remote metadata was verified; weights were not reloaded for inference.",
+    "McNemar tests paired correctness, not macro-F1.",
+    "Independent annotation and novelty verification remain pending."
+  ]
+}
