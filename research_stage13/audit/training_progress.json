@@ -1,0 +1,72 @@
+{
+  "completed_runs": 1,
+  "planned_runs": 8,
+  "results": [
+    {
+      "mode": "standard",
+      "seed": 42,
+      "name": "standard_seed42",
+      "configuration_sha256": "4383bb2bf59cafeabbaebdfef641768276a81624f5a9ce9c065b0e170e837e99",
+      "source_sha256": "0342d60a1e8b254f81a61f48b7e0794bf66a224ee425197c77e6f746d63586a6",
+      "backbone": "csebuetnlp/banglabert",
+      "hf_revision": "9ce791f330578f50da6bc52b54205166fb5d1c8c",
+      "best_epoch": 3,
+      "best_training_validation_f1": 0.8114318520025887,
+      "metrics": {
+        "accuracy": 0.8097826086956522,
+        "macro_f1": 0.8114318520025887,
+        "macro_precision": 0.8081886860124013,
+        "macro_recall": 0.8173309178961433,
+        "nll": 0.5178406734397739,
+        "brier": 0.28917153918411526,
+        "ece": 0.08330070554069521
+      },
+      "total_parameters": 110224131,
+      "encoder_parameters": 110026752,
+      "head_parameters": 197379,
+      "checkpoint_dtype": "FP16",
+      "checkpoint_sha256": "cbd853de3fa23b4ad0c757fa9e49b61dfdfb4a219c5bcb0a086606d526d81a71",
+      "prediction_sha256": "b279acd045f9f25c71f0f255678f31af66d2e016b9488d4485137960500dcd59",
+      "checkpoint_size_bytes": 220517591,
+      "runtime_minutes": 3.8208354155222577,
+      "history": [
+        {
+          "mode": "standard",
+          "seed": 42,
+          "epoch": 1,
+          "training_loss": 0.7128355700728273,
+          "validation_macro_f1": 0.7753569472464296,
+          "validation_accuracy": 0.7755434782608696,
+          "epoch_minutes": 0.8943923036257426
+        },
+        {
+          "mode": "standard",
+          "seed": 42,
+          "epoch": 2,
+          "training_loss": 0.4290629125312327,
+          "validation_macro_f1": 0.8093848164158709,
+          "validation_accuracy": 0.8097826086956522,
+          "epoch_minutes": 0.8908612251281738
+        },
+        {
+          "mode": "standard",
+          "seed": 42,
+          "epoch": 3,
+          "training_loss": 0.2892313748792377,
+          "validation_macro_f1": 0.8114318520025887,
+          "validation_accuracy": 0.8097826086956522,
+          "epoch_minutes": 0.9227177341779073
+        },
+        {
+          "mode": "standard",
+          "seed": 42,
+          "epoch": 4,
+          "training_loss": 0.1987424499279569,
+          "validation_macro_f1": 0.8099927752338765,
+          "validation_accuracy": 0.8081521739130435,
+          "epoch_minutes": 0.9182547012964885
+        }
+      ]
+    }
+  ]
+}
