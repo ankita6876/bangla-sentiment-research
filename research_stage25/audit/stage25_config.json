@@ -1,0 +1,31 @@
+{
+  "protocol_sha256": "32efaea607a2bbdf8b79326bc1181558126bb3146ee8195bce9e44f10943c895",
+  "pair_sha256": "6e68184fc89e7b02276805fb39b57cd17d7def7267ab9ab5c60f3469d0ed7c14",
+  "seed": 42,
+  "backbone": "csebuetnlp/banglabert",
+  "epochs": 4,
+  "max_length": 96,
+  "microbatch": 16,
+  "gradient_accumulation": 2,
+  "pair_batch": 4,
+  "lr": 2e-05,
+  "weight_decay": 0.01,
+  "warmup": 0.1,
+  "gradient_clip": 1.0,
+  "alpha": 1.0,
+  "lambda_boundary": 0.2,
+  "lambda_consistency": 0.1,
+  "margin": 0.5,
+  "experiments": {
+    "E1": "standard",
+    "E2": "source_replay",
+    "E3": "counterfactual_ce",
+    "E4": "boundary",
+    "E5": "consistency",
+    "E6": "bicl_full"
+  },
+  "checkpoint_dtype": "float32",
+  "torch_version": "2.10.0+cu128",
+  "transformers_version": "5.0.0",
+  "gpu": "Tesla T4"
+}
