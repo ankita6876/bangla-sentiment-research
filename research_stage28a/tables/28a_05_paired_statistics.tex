@@ -1,0 +1,34 @@
+\begin{tabular}{llrrrrrrr}
+\toprule
+system & reference & delta\_macro\_f1 & ci\_low & ci\_high & gained & lost & mcnemar\_p & mcnemar\_holm\_p \\
+\midrule
+MuRIL & BanglaBERT & -0.0362 & -0.0536 & -0.0193 & 101 & 166 & 0.0001 & 0.0017 \\
+IndicBERTv2 & BanglaBERT & -0.0090 & -0.0249 & 0.0070 & 104 & 120 & 0.3162 & 1.0000 \\
+XLM-R-Large & BanglaBERT & -0.0120 & -0.0290 & 0.0045 & 113 & 135 & 0.1823 & 1.0000 \\
+mDeBERTa & BanglaBERT & -0.1070 & -0.1275 & -0.0860 & 102 & 294 & 0.0000 & 0.0000 \\
+BanglaBERT + MuRIL & BanglaBERT & 0.0029 & -0.0066 & 0.0123 & 42 & 37 & 0.6530 & 1.0000 \\
+BanglaBERT + IndicBERTv2 & BanglaBERT & 0.0059 & -0.0040 & 0.0157 & 48 & 37 & 0.2780 & 1.0000 \\
+BanglaBERT + XLM-R-Large & BanglaBERT & 0.0126 & 0.0011 & 0.0243 & 67 & 44 & 0.0363 & 0.4720 \\
+BanglaBERT + mDeBERTa & BanglaBERT & -0.0078 & -0.0183 & 0.0023 & 38 & 51 & 0.2031 & 1.0000 \\
+MuRIL + IndicBERTv2 & BanglaBERT & -0.0092 & -0.0244 & 0.0063 & 95 & 110 & 0.3282 & 1.0000 \\
+MuRIL + XLM-R-Large & BanglaBERT & -0.0076 & -0.0236 & 0.0085 & 105 & 119 & 0.3851 & 1.0000 \\
+MuRIL + mDeBERTa & BanglaBERT & -0.0530 & -0.0704 & -0.0353 & 91 & 185 & 0.0000 & 0.0000 \\
+IndicBERTv2 + XLM-R-Large & BanglaBERT & 0.0025 & -0.0129 & 0.0177 & 101 & 97 & 0.8312 & 1.0000 \\
+IndicBERTv2 + mDeBERTa & BanglaBERT & -0.0218 & -0.0369 & -0.0056 & 87 & 125 & 0.0109 & 0.1631 \\
+XLM-R-Large + mDeBERTa & BanglaBERT & -0.0190 & -0.0358 & -0.0029 & 101 & 135 & 0.0315 & 0.4408 \\
+BanglaBERT & BanglaBERT + XLM-R-Large & -0.0126 & -0.0243 & -0.0011 & 44 & 67 & 0.0363 & 0.4720 \\
+MuRIL & BanglaBERT + XLM-R-Large & -0.0488 & -0.0656 & -0.0324 & 77 & 165 & 0.0000 & 0.0000 \\
+IndicBERTv2 & BanglaBERT + XLM-R-Large & -0.0217 & -0.0374 & -0.0065 & 82 & 121 & 0.0075 & 0.1200 \\
+XLM-R-Large & BanglaBERT + XLM-R-Large & -0.0247 & -0.0373 & -0.0125 & 48 & 93 & 0.0002 & 0.0038 \\
+mDeBERTa & BanglaBERT + XLM-R-Large & -0.1196 & -0.1394 & -0.0998 & 74 & 289 & 0.0000 & 0.0000 \\
+BanglaBERT + MuRIL & BanglaBERT + XLM-R-Large & -0.0097 & -0.0202 & 0.0007 & 38 & 56 & 0.0790 & 0.8687 \\
+BanglaBERT + IndicBERTv2 & BanglaBERT + XLM-R-Large & -0.0068 & -0.0174 & 0.0038 & 42 & 54 & 0.2615 & 1.0000 \\
+BanglaBERT + mDeBERTa & BanglaBERT + XLM-R-Large & -0.0204 & -0.0321 & -0.0088 & 38 & 74 & 0.0009 & 0.0164 \\
+MuRIL + IndicBERTv2 & BanglaBERT + XLM-R-Large & -0.0218 & -0.0365 & -0.0078 & 69 & 107 & 0.0051 & 0.0874 \\
+MuRIL + XLM-R-Large & BanglaBERT + XLM-R-Large & -0.0203 & -0.0325 & -0.0081 & 49 & 86 & 0.0018 & 0.0331 \\
+MuRIL + mDeBERTa & BanglaBERT + XLM-R-Large & -0.0657 & -0.0826 & -0.0488 & 66 & 183 & 0.0000 & 0.0000 \\
+IndicBERTv2 + XLM-R-Large & BanglaBERT + XLM-R-Large & -0.0101 & -0.0219 & 0.0011 & 48 & 67 & 0.0928 & 0.9282 \\
+IndicBERTv2 + mDeBERTa & BanglaBERT + XLM-R-Large & -0.0344 & -0.0493 & -0.0195 & 67 & 128 & 0.0000 & 0.0003 \\
+XLM-R-Large + mDeBERTa & BanglaBERT + XLM-R-Large & -0.0317 & -0.0445 & -0.0192 & 44 & 101 & 0.0000 & 0.0001 \\
+\bottomrule
+\end{tabular}

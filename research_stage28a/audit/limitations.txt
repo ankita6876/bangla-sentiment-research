@@ -1,0 +1,20 @@
+
+STAGE 28A INTERPRETATION
+
+1. Single-seed development investigation.
+2. Pair selection is exploratory.
+3. No validation-trained router is permitted.
+4. Oracle performance uses true labels.
+5. The mDeBERTa repair uses FP32 trainable
+   parameters with FP16 autocast.
+6. Evaluation microbatch is reduced to 16.
+7. XLM-R-Large used Adafactor.
+8. MuRIL tokenizer serialization requires
+   an additional reload verification.
+9. Existing validation results are not
+   independent confirmation.
+10. OOF predictions from every selected
+    backbone are required for supervised
+    fusion development.
+11. No architectural novelty or superiority
+    is established in this stage.

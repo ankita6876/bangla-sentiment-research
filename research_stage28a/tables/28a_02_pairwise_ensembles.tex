@@ -1,0 +1,16 @@
+\begin{tabular}{lllrrrrrrrrrrrrrrrrr}
+\toprule
+model\_a & model\_b & ensemble & accuracy & macro\_f1 & negative\_f1 & neutral\_f1 & positive\_f1 & macro\_precision & macro\_recall & nll & brier & ece & disagreement & both\_correct & a\_only\_correct & b\_only\_correct & both\_wrong & pair\_oracle\_accuracy & gain\_over\_best\_member \\
+\midrule
+BanglaBERT & XLM-R-Large & BanglaBERT + XLM-R-Large & 0.8288 & 0.8302 & 0.8242 & 0.7983 & 0.8681 & 0.8277 & 0.8336 & 0.4562 & 0.2555 & 0.0517 & 0.1446 & 1367 & 135 & 113 & 225 & 0.8777 & 0.0126 \\
+BanglaBERT & IndicBERTv2 & BanglaBERT + IndicBERTv2 & 0.8223 & 0.8234 & 0.8147 & 0.7888 & 0.8668 & 0.8216 & 0.8259 & 0.4573 & 0.2559 & 0.0489 & 0.1337 & 1382 & 120 & 104 & 234 & 0.8728 & 0.0059 \\
+BanglaBERT & MuRIL & BanglaBERT + MuRIL & 0.8190 & 0.8205 & 0.8139 & 0.7849 & 0.8627 & 0.8184 & 0.8231 & 0.4876 & 0.2683 & 0.0432 & 0.1582 & 1336 & 166 & 101 & 237 & 0.8712 & 0.0029 \\
+IndicBERTv2 & XLM-R-Large & IndicBERTv2 + XLM-R-Large & 0.8185 & 0.8201 & 0.8196 & 0.7876 & 0.8530 & 0.8175 & 0.8236 & 0.4657 & 0.2603 & 0.0460 & 0.1446 & 1359 & 127 & 121 & 233 & 0.8734 & 0.0116 \\
+MuRIL & XLM-R-Large & MuRIL + XLM-R-Large & 0.8087 & 0.8099 & 0.8019 & 0.7801 & 0.8478 & 0.8075 & 0.8134 & 0.4980 & 0.2762 & 0.0607 & 0.1565 & 1329 & 108 & 151 & 252 & 0.8630 & 0.0044 \\
+BanglaBERT & mDeBERTa & BanglaBERT + mDeBERTa & 0.8092 & 0.8098 & 0.8004 & 0.7804 & 0.8485 & 0.8075 & 0.8137 & 0.5012 & 0.2808 & 0.0340 & 0.2435 & 1208 & 294 & 102 & 236 & 0.8717 & -0.0078 \\
+MuRIL & IndicBERTv2 & MuRIL + IndicBERTv2 & 0.8082 & 0.8084 & 0.7944 & 0.7814 & 0.8494 & 0.8064 & 0.8115 & 0.5030 & 0.2782 & 0.0413 & 0.1522 & 1336 & 101 & 150 & 253 & 0.8625 & -0.0001 \\
+XLM-R-Large & mDeBERTa & XLM-R-Large + mDeBERTa & 0.7978 & 0.7985 & 0.7874 & 0.7658 & 0.8424 & 0.7955 & 0.8045 & 0.5181 & 0.2916 & 0.0234 & 0.2326 & 1211 & 269 & 99 & 261 & 0.8582 & -0.0070 \\
+IndicBERTv2 & mDeBERTa & IndicBERTv2 + mDeBERTa & 0.7957 & 0.7958 & 0.7842 & 0.7686 & 0.8346 & 0.7938 & 0.7999 & 0.5137 & 0.2920 & 0.0195 & 0.2353 & 1205 & 281 & 105 & 249 & 0.8647 & -0.0127 \\
+MuRIL & mDeBERTa & MuRIL + mDeBERTa & 0.7652 & 0.7645 & 0.7399 & 0.7369 & 0.8167 & 0.7622 & 0.7692 & 0.5867 & 0.3293 & 0.0387 & 0.2136 & 1201 & 236 & 109 & 294 & 0.8402 & -0.0168 \\
+\bottomrule
+\end{tabular}
