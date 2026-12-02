@@ -1,0 +1,23 @@
+
+STAGE 26 INTERPRETATION LIMITATIONS
+
+1. All validation analyses are exploratory.
+2. Training-pair accuracy does not by itself prove memorization.
+3. Counterfactual repetition is reconstructed from the
+   locked schedule, not measured gradient influence.
+4. OOF disagreement is not proof of label corruption.
+5. Representation purity depends on the chosen representation
+   and distance metric.
+6. PCA is a visualization, not proof of class separability.
+7. Neutral bias sweeps use the development labels and are
+   not independently validated performance improvements.
+8. No new backbone was evaluated.
+9. No new neural network was trained.
+10. Three diagnostic linear probes were fitted on training
+    representations.
+11. No validation failure examples are authorized for training.
+12. BICL superiority remains unestablished.
+13. The supervision has AI-assisted annotation provenance
+    and no independent second-reviewer confirmation.
+14. Checkpoint replay uses prediction agreement as its
+    acceptance criterion; numerical deviations are recorded.

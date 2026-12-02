@@ -1,0 +1,5 @@
+intervention,pairs,total_exposures,mean_exposures,min_exposures,max_exposures,weighted_exposure_proxy
+evidence_removal,13,679,52.23076923076923,52,53,1163.8893967778192
+neutral_reconstruction,20,1040,52.0,52,52,1931.1502435369048
+polarity_reversal,71,3699,52.098591549295776,52,54,3125.339865118022
+sentiment_preservation,73,3798,52.02739726027397,52,53,2996.7976770325963
