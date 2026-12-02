@@ -1,0 +1,55 @@
+{
+  "stage": 27,
+  "seed": 42,
+  "max_length": 96,
+  "epochs": 4,
+  "effective_batch": 32,
+  "lr": 2e-05,
+  "weight_decay": 0.01,
+  "warmup": 0.1,
+  "gradient_clip": 1.0,
+  "raw_sha256": "4580950af06bbfbe5bd79e20957b63a2ed122af2a6a3e685b10576d3f70241c5",
+  "partition_package_sha256": "b433bd773487701717d66c53854c3f90988d2281f10c0ef314173baf43a2988c",
+  "models": {
+    "BanglaBERT": {
+      "repo": "csebuetnlp/banglabert",
+      "microbatch": 16,
+      "official_normalizer": true,
+      "gradient_checkpointing": false,
+      "revision": "9ce791f330578f50da6bc52b54205166fb5d1c8c"
+    },
+    "MuRIL": {
+      "repo": "google/muril-base-cased",
+      "microbatch": 8,
+      "official_normalizer": false,
+      "gradient_checkpointing": true,
+      "revision": "afd9f36c7923d54e97903922ff1b260d091d202f"
+    },
+    "IndicBERTv2": {
+      "repo": "ai4bharat/IndicBERTv2-MLM-only",
+      "microbatch": 8,
+      "official_normalizer": false,
+      "gradient_checkpointing": true,
+      "revision": "8598f13fe52443bc3fc054fcd665944560145b5c"
+    },
+    "mDeBERTa": {
+      "repo": "microsoft/mdeberta-v3-base",
+      "microbatch": 8,
+      "official_normalizer": false,
+      "gradient_checkpointing": true,
+      "revision": "a0484667b22365f84929a935b5e50a51f71f159d"
+    },
+    "XLM-R-Large": {
+      "repo": "FacebookAI/xlm-roberta-large",
+      "microbatch": 4,
+      "official_normalizer": false,
+      "gradient_checkpointing": true,
+      "revision": "c23d21b0620b635a76227c604d44e43a9f0ee389"
+    }
+  },
+  "historical_best": 0.8287035909704495,
+  "checkpoint_dtype": "float16",
+  "selection_metric": "validation_macro_f1",
+  "test_evaluation": false,
+  "external_evaluation": false
+}

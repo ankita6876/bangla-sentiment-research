@@ -1,0 +1,10 @@
+\begin{tabular}{lllrrrrrrrrrrrrrrrr}
+\toprule
+model & backbone & optimizer & parameters & best\_epoch & successful\_updates & runtime\_minutes & peak\_gpu\_memory\_gib & token\_overlap & accuracy & macro\_f1 & negative\_f1 & neutral\_f1 & positive\_f1 & macro\_precision & macro\_recall & nll & brier & ece \\
+\midrule
+BanglaBERT & csebuetnlp/banglabert & AdamW & 110619651 & 3 & 1150 & 3.9602 & 2.4746 & 0 & 0.8163 & 0.8176 & 0.8075 & 0.7821 & 0.8632 & 0.8152 & 0.8207 & 0.5113 & 0.2794 & 0.0866 \\
+MuRIL & google/muril-base-cased & AdamW & 237558531 & 4 & 1149 & 8.7987 & 4.6910 & 0 & 0.7810 & 0.7814 & 0.7599 & 0.7519 & 0.8322 & 0.7788 & 0.7855 & 0.6065 & 0.3357 & 0.0625 \\
+IndicBERTv2 & ai4bharat/IndicBERTv2-MLM-only & AdamW & 278043651 & 3 & 1150 & 9.5009 & 5.5941 & 0 & 0.8076 & 0.8085 & 0.8032 & 0.7795 & 0.8429 & 0.8071 & 0.8109 & 0.5227 & 0.2849 & 0.0716 \\
+XLM-R-Large & FacebookAI/xlm-roberta-large & Adafactor & 559893507 & 4 & 1147 & 31.8521 & 6.1067 & 0 & 0.8043 & 0.8055 & 0.7945 & 0.7716 & 0.8504 & 0.8030 & 0.8092 & 0.5542 & 0.2932 & 0.0943 \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,5 @@
+model,errors,false_neutral,missed_neutral,polarity_reversal
+BanglaBERT,338,136,175,27
+MuRIL,403,150,201,52
+IndicBERTv2,354,136,178,40
+XLM-R-Large,360,141,184,35

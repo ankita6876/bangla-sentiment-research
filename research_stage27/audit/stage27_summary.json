@@ -1,0 +1,39 @@
+{
+  "stage": 27,
+  "planned_models": 5,
+  "completed_models": 4,
+  "failed_models": [
+    {
+      "model": "mDeBERTa",
+      "exception": "ValueError",
+      "message": "Attempting to unscale FP16 gradients."
+    }
+  ],
+  "training_samples": 9204,
+  "validation_samples": 1840,
+  "seed": 42,
+  "best_single_model": "BanglaBERT",
+  "best_single_macro_f1": 0.8175612599634251,
+  "matched_banglabert_macro_f1": 0.8175612599634251,
+  "best_alternative": "IndicBERTv2",
+  "best_alternative_macro_f1": 0.8085214587617457,
+  "alternative_gain_over_reference": -0.009039801201679354,
+  "historical_best_ensemble": 0.8287035909704495,
+  "best_exploratory_ensemble": "BanglaBERT_plus_XLM-R-Large",
+  "best_exploratory_ensemble_f1": 0.8302054178756193,
+  "oracle_accuracy": 0.9135869565217392,
+  "all_completed_models_wrong": 159,
+  "screening_minimum_gain": 0.01,
+  "screening_gate_pass": false,
+  "all_models_completed": false,
+  "optimizer_identical_across_models": false,
+  "test_evaluation": false,
+  "external_evaluation": false,
+  "independent_confirmation": false,
+  "proposed_architecture_trained": false,
+  "novelty_verified": false,
+  "superiority_established": false,
+  "new_figures": 10,
+  "new_figure_files": 30,
+  "decision": "SCREENING IMPROVEMENT REQUIREMENT NOT MET"
+}

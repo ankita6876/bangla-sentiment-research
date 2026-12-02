@@ -1,0 +1,21 @@
+
+STAGE 27 LIMITATIONS
+
+1. Single-seed development screening.
+2. All models use the same locked train and validation cohorts.
+3. The historical validation ensemble was selected on these data.
+4. No independent test or external evaluation is performed.
+5. XLM-R-Large uses Adafactor for memory efficiency;
+   other models use AdamW.
+6. Microbatch size and gradient checkpointing differ.
+7. The effective batch and attempted update budget are matched.
+8. Successful update differences are recorded.
+9. Tokenizer-specific truncation and token overlap are recorded.
+10. FP16 checkpoint quantization may alter predictions slightly.
+11. Archived checkpoint results are used consistently.
+12. Ensemble diagnostics are exploratory.
+13. Pretraining contamination cannot be completely excluded.
+14. Stronger pretrained backbones do not constitute novelty.
+15. McNemar tests evaluate paired classification accuracy,
+    not directly macro-F1.
+16. No architectural superiority claim is authorized.
