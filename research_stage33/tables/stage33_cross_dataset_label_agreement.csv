@@ -1,0 +1,4 @@
+label,training_samples,samples_with_neighbors,mean_label_agreement
+0,2577,203,0.6413058243655219
+1,3545,319,0.4060531064260716
+2,3082,626,0.7846425415132754

@@ -1,0 +1,114 @@
+{
+  "stage": 33,
+  "method": "Reliability-Guided Boundary Learning",
+  "novelty_verified": false,
+  "model": "csebuetnlp/banglabert",
+  "model_revision": "9ce791f330578f50da6bc52b54205166fb5d1c8c",
+  "seed": 42,
+  "max_length": 96,
+  "epochs": 4,
+  "microbatch": 16,
+  "accumulation": 2,
+  "learning_rate": 2e-05,
+  "weight_decay": 0.01,
+  "warmup_fraction": 0.1,
+  "gradient_clip": 1.0,
+  "selection": "fixed_final_epoch",
+  "boundary_lambda": 0.2,
+  "supervision_sha256": "9a52ba8292013902c8e0c21292c9fa7b72bf77456fd290571789aed8decb70cb",
+  "source_sha256": "3a7cd56340e85da46774aeba2d9389a4b86624ddf7a1dfab5e56e40598be47a5",
+  "train_membership_sha256": "72b3cb275e47e5a8b9c5f64201771e41deb313e711b9c2ae79bb1509f7ed7f36",
+  "validation_membership_sha256": "d64fbf0ea3cd419c2c83f765e7f73ec857dbc937a565d7986f60d17eacefec4e",
+  "oof_manifest": [
+    {
+      "model": "BanglaBERT",
+      "fold": 0,
+      "samples": 3074,
+      "prediction_sha256": "d46ec3542c38285e775508640b6df36f04bdb8b269ef0e6aabe077cb3ee0a99c",
+      "metadata_sha256": "d1e2bb0f2d88f3ff03d92b838a5426a69926ae5d69fb2c0503b755cdb4bc2d1d",
+      "token_overlap": 0
+    },
+    {
+      "model": "BanglaBERT",
+      "fold": 1,
+      "samples": 3069,
+      "prediction_sha256": "c68f21e498649f90949a98b405bb90449b9c145b699150e1918bd9cb37f96b12",
+      "metadata_sha256": "ae3996e0ba6e4ae384f735e38a1b4a6c2f573402a654994b8397686db126c141",
+      "token_overlap": 0
+    },
+    {
+      "model": "BanglaBERT",
+      "fold": 2,
+      "samples": 3061,
+      "prediction_sha256": "52d0b63984926835167f6072391a23d0baaf69fcfd7427d1d6e0d5e5c214f407",
+      "metadata_sha256": "4f0875077d330c5076b4ca30a7a05969c62bb646a9e4748b42b279565fb9bfea",
+      "token_overlap": 0
+    },
+    {
+      "model": "XLM-R-Large",
+      "fold": 0,
+      "samples": 3074,
+      "prediction_sha256": "986006b6f579ca2a01e4cd3bd62d45b3d578969fd38f25d737f6a6094a73f7d8",
+      "metadata_sha256": "1c44deb67c65dc3b0d3e10c4f4d9c58b86cf988e107597450c17b34b1b219704",
+      "token_overlap": 0
+    },
+    {
+      "model": "XLM-R-Large",
+      "fold": 1,
+      "samples": 3069,
+      "prediction_sha256": "13c9986c2b9094e441a1b96f9bd5c336a3a23a5680a5349c6b1dd5a67a3aeb21",
+      "metadata_sha256": "196f0216c48f55c6fe73f11f5d0b454e2aef4a5b7b53f65fe965f05af8f77c18",
+      "token_overlap": 0
+    },
+    {
+      "model": "XLM-R-Large",
+      "fold": 2,
+      "samples": 3061,
+      "prediction_sha256": "ee4138f4dc374a32b809b977ea741f98a4d61be9dbce7b6c284b662b90bcebf2",
+      "metadata_sha256": "069bbfec8a527ff5d6dfced9ba9b8944e08d30de0409a89bf4fa68119a22f51c",
+      "token_overlap": 0
+    },
+    {
+      "model": "IndicBERTv2",
+      "fold": 0,
+      "samples": 3074,
+      "prediction_sha256": "27b15bb814bdc3cd867b41fcc47cb66b0f7a0fb37c4bd55a83b8ea83b54ac112",
+      "metadata_sha256": "8d06d104cf7baab3767bde20424512b8e2f18129732054cdbce9ea1291d49ea0",
+      "token_overlap": 0
+    },
+    {
+      "model": "IndicBERTv2",
+      "fold": 1,
+      "samples": 3069,
+      "prediction_sha256": "72e628155d41f49a36c7b966d7994e81d41210548ba8f4bf0facfa564af19faa",
+      "metadata_sha256": "7cd8f590ff24bb23f9e3e0c693192003603a3efc804cb4683da5ea56cbd98d91",
+      "token_overlap": 0
+    },
+    {
+      "model": "IndicBERTv2",
+      "fold": 2,
+      "samples": 3061,
+      "prediction_sha256": "f64e40e15111e2d902ead9953fec7ff608f6d95cd1846ab9f5e45e21465f270a",
+      "metadata_sha256": "d8d8bab0044d044725a1f20db965e58f54f2bac90824389f743a8fc19cda7378",
+      "token_overlap": 0
+    }
+  ],
+  "experiments": [
+    "E1_standard",
+    "E2_label_smoothing",
+    "E3_reliability_weighting",
+    "E4_random_weighting",
+    "E5_reliability_soft_targets",
+    "E6_RGBL"
+  ],
+  "auxiliary_neighborhoods_used_for_training": false,
+  "training_labels_changed": false,
+  "training_samples_removed": false,
+  "primary_candidate": "E6_RGBL",
+  "primary_control": "E5_reliability_soft_targets",
+  "minimum_historical_gain": 0.02,
+  "aspirational_macro_f1": 0.87,
+  "test_evaluation": false,
+  "external_evaluation": false,
+  "config_hash": "21f3789e27639865c504f1dab89610a5c30dfb6ec3823e01da83d91263244fe1"
+}

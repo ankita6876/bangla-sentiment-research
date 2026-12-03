@@ -1,0 +1,17 @@
+\begin{tabular}{llrrrrrrr}
+\toprule
+candidate & reference & macro_f1_delta & ci_lower & ci_upper & gained & lost & mcnemar_p & holm_mcnemar_p \\
+\midrule
+E2_label_smoothing & E1_standard & -0.001098 & -0.005546 & 0.003135 & 7 & 9 & 0.803619 & 1.000000 \\
+E3_reliability_weighting & E1_standard & -0.000356 & -0.006908 & 0.006166 & 18 & 19 & 1.000000 & 1.000000 \\
+E4_random_weighting & E1_standard & -0.003276 & -0.009630 & 0.003187 & 14 & 20 & 0.391528 & 1.000000 \\
+E5_reliability_soft_targets & E1_standard & 0.004949 & -0.001377 & 0.011609 & 22 & 13 & 0.175465 & 1.000000 \\
+E6_RGBL & E1_standard & 0.004133 & -0.003516 & 0.011570 & 28 & 21 & 0.391603 & 1.000000 \\
+E6_RGBL & E2_label_smoothing & 0.005232 & -0.002032 & 0.012388 & 27 & 18 & 0.232693 & 1.000000 \\
+E6_RGBL & E3_reliability_weighting & 0.004490 & -0.001541 & 0.010428 & 20 & 12 & 0.215327 & 1.000000 \\
+E6_RGBL & E4_random_weighting & 0.007410 & -0.000811 & 0.015492 & 34 & 21 & 0.104789 & 1.000000 \\
+E6_RGBL & E5_reliability_soft_targets & -0.000815 & -0.007411 & 0.005640 & 17 & 19 & 0.867939 & 1.000000 \\
+E6_RGBL & historical_best & -0.015428 & -0.028165 & -0.002821 & 55 & 84 & 0.017236 & 0.189600 \\
+E3_reliability_weighting & E4_random_weighting & 0.002920 & -0.004346 & 0.010341 & 26 & 21 & 0.560065 & 1.000000 \\
+\bottomrule
+\end{tabular}

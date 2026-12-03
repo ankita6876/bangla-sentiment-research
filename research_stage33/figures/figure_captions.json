@@ -1,0 +1,13 @@
+{
+  "stage33_01_reliability_distribution": "Training-only out-of-fold reliability distributions.",
+  "stage33_02_oof_common_errors": "Common training errors across three OOF backbones.",
+  "stage33_03_cross_dataset_agreement": "Lexical neighborhood label agreement between BECS and BLUGE.",
+  "stage33_04_weighting_controls": "Reliability weights and class-stratified random control.",
+  "stage33_05_macro_f1": "Fixed-budget comparison of reliability-aware training.",
+  "stage33_06_classwise_f1": "Class-specific performance across all controls.",
+  "stage33_07_learning_curves": "Development learning curves under matched training budgets.",
+  "stage33_08_error_decomposition": "Neutral-related errors and polarity reversals.",
+  "stage33_09_calibration": "Calibration across reliability-aware objectives.",
+  "stage33_10_bootstrap": "Paired group-bootstrap confidence intervals.",
+  "stage33_11_rgbl_confusion_matrix": "Confusion matrix of the RGBL pilot."
+}

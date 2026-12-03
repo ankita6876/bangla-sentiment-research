@@ -1,0 +1,4 @@
+label,samples,all_models_wrong,all_models_correct,persistent_error_rate
+0,496,20,264,0.04032258064516129
+1,733,51,349,0.06957708049113233
+2,611,31,437,0.05073649754500818

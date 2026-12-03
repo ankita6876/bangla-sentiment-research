@@ -1,0 +1,8 @@
+experiment,errors,false_neutral,missed_neutral,polarity_reversal,neutral_related_fraction
+E1_standard,340,137,178,25,0.9264705882352942
+E2_label_smoothing,342,137,179,26,0.9239766081871345
+E3_reliability_weighting,341,129,184,28,0.9178885630498533
+E4_random_weighting,346,137,182,27,0.9219653179190751
+E5_reliability_soft_targets,331,124,179,28,0.9154078549848943
+E6_RGBL,333,126,181,26,0.9219219219219219
+historical_best,304,158,122,24,0.9210526315789473
