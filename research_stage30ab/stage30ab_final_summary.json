@@ -1,0 +1,47 @@
+{
+  "stage": "30AB",
+  "training_samples": 9204,
+  "training_class_counts": {
+    "neutral": 3545,
+    "positive": 3082,
+    "negative": 2577
+  },
+  "counterfactual_pairs": 177,
+  "source_files_recovered": 21,
+  "neural_classes_recovered": 21,
+  "stages_with_neural_classes": [
+    "Stage 13",
+    "Stage 15",
+    "Stage 28BC",
+    "Stage 29",
+    "Stage 6E",
+    "Stage 7B",
+    "Stage 7DE",
+    "Stage 8A",
+    "Stage 8B",
+    "Stage 8C"
+  ],
+  "required_missing_stages": [
+    "Stage 25"
+  ],
+  "cse_source_recovered": true,
+  "potential_span_columns": [],
+  "private_annotation_candidates": 300,
+  "new_gold_annotations": 0,
+  "heuristic_cues_are_gold_labels": false,
+  "validation_used": false,
+  "test_used": false,
+  "external_evaluation": false,
+  "gpu_training": false,
+  "novelty_verified": false,
+  "architecture_finalized": false,
+  "new_figures": 5,
+  "limitations": [
+    "Lexical cues are incomplete heuristic indicators.",
+    "Static source matching cannot establish novelty.",
+    "Counterfactual pairs are not automatically token rationales.",
+    "Independent literature review remains necessary.",
+    "No additional model performance has been measured."
+  ],
+  "decision": "SOURCE RECOVERY INCOMPLETE"
+}

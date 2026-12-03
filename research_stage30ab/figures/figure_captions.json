@@ -1,0 +1,7 @@
+{
+  "stage30_01_cue_coverage": "Class-specific heuristic linguistic cue coverage.",
+  "stage30_02_mechanism_inventory": "Static identifier-based mechanism screening. Detection does not establish equivalence.",
+  "stage30_03_training_distribution": "Locked BECS training class distribution.",
+  "stage30_04_supervision_scale": "Scale comparison between training sentences and locked counterfactual pairs; units are different.",
+  "stage30_05_modifier_distribution": "Heuristic negation, contrast and intensity coverage."
+}

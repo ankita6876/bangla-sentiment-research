@@ -1,0 +1,9 @@
+measurement,count,denominator,percentage
+Locked training sentences,9204,9204,100.0
+Neutral training sentences,3545,9204,38.51586266840504
+Neutral with positive lexical cue,183,3545,5.162200282087447
+Neutral with negative lexical cue,19,3545,0.535966149506347
+Polar without listed polarity cue,4221,5659,74.58915002650645
+Sentences containing modifier cues,2546,9204,27.661886136462407
+Mixed positive and negative cues,15,9204,0.16297262059973924
+Locked counterfactual pairs,177,9204,1.9230769230769231
