@@ -1,0 +1,46 @@
+
+STAGE 28BC LIMITATIONS
+
+1. CSEF-Net is a provisional proposed
+   probability-level fusion architecture.
+
+2. Backbone training uses three group-disjoint
+   folds and fixed final-epoch checkpoints.
+
+3. Fusion training uses only OOF predictions.
+
+4. Full-model validation predictions come
+   from earlier development-selected checkpoints.
+
+5. Fold models use less training data than
+   full-data backbone models, which may cause
+   a distribution mismatch for the fusion head.
+
+6. The three backbone identities were selected
+   using historical development results.
+
+7. XLM-R-Large uses Adafactor, while the other
+   selected backbones use AdamW.
+
+8. Fusion seeds do not constitute independent
+   multi-seed backbone training.
+
+9. The generic neural control is approximately
+   parameter matched, not exactly identical.
+
+10. Some CSEF-Net ablations retain unused
+    parameters. Effective active capacity differs.
+
+11. Bootstrap intervals are exploratory and
+    not adjusted for model-selection effects.
+
+12. McNemar tests concern accuracy rather
+    than macro-F1 directly.
+
+13. No new independent test or external
+    evaluation has been performed.
+
+14. Novelty requires a separate literature audit.
+
+15. No claim of independent superiority is
+    authorized by this development experiment.

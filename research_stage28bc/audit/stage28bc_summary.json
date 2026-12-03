@@ -1,0 +1,69 @@
+{
+  "stage": "28BC",
+  "oof_backbones": [
+    "BanglaBERT",
+    "XLM-R-Large",
+    "IndicBERTv2"
+  ],
+  "oof_models_completed": 9,
+  "oof_training_samples": 9204,
+  "validation_samples": 1840,
+  "fusion_modes": [
+    "generic_control",
+    "global_router",
+    "class_router",
+    "fixed_fusion",
+    "no_boundary",
+    "no_interaction",
+    "full"
+  ],
+  "fusion_seeds": [
+    42,
+    123,
+    2026
+  ],
+  "best_system": "fusion_no_boundary",
+  "best_macro_f1": 0.8358872128074695,
+  "csef_full_macro_f1": 0.8349662291265939,
+  "csef_full_metrics": {
+    "accuracy": 0.8336956521739131,
+    "macro_f1": 0.8349662291265939,
+    "negative_f1": 0.8258196721311475,
+    "neutral_f1": 0.8117489986648865,
+    "positive_f1": 0.867330016583748,
+    "macro_precision": 0.8377820572673514,
+    "macro_recall": 0.8326472511311124,
+    "nll": 0.43410653035169394,
+    "brier": 0.24607394539673688,
+    "ece": 0.03410302899738646
+  },
+  "previous_pair_macro_f1": 0.8302054178756193,
+  "strongest_control": "fusion_no_boundary",
+  "gain_over_strongest_control": -0.0009209836808755645,
+  "minimum_screening_gain": 0.02,
+  "desired_macro_f1": 0.87,
+  "desired_target_reached": false,
+  "metric_improvements": {
+    "accuracy": true,
+    "macro_f1": true,
+    "macro_precision": true,
+    "macro_recall": false,
+    "negative_f1": true,
+    "neutral_f1": true,
+    "positive_f1": false,
+    "nll": true,
+    "brier": true,
+    "ece": true
+  },
+  "screening_gate_pass": false,
+  "csef_fusion_parameters": 7696,
+  "generic_control_parameters": 7731,
+  "validation_used_for_training": false,
+  "test_evaluation": false,
+  "external_evaluation": false,
+  "novelty_verified": false,
+  "independent_superiority_established": false,
+  "new_figures": 8,
+  "new_figure_files": 24,
+  "decision": "STRICT PERFORMANCE REQUIREMENT NOT MET"
+}

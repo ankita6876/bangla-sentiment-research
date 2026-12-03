@@ -1,0 +1,26 @@
+{
+  "stage": "28BC",
+  "backbones": [
+    "BanglaBERT",
+    "XLM-R-Large",
+    "IndicBERTv2"
+  ],
+  "folds": 3,
+  "fold_seed": 42,
+  "fold_epochs": 4,
+  "fusion_seeds": [
+    42,
+    123,
+    2026
+  ],
+  "base_config_hash": "5240106ca4f4cd2f4284ee9936036cfd9dcb16be9508bf18082b07957a805506",
+  "training_samples": 9204,
+  "validation_samples": 1840,
+  "max_length": 96,
+  "effective_batch": 32,
+  "target_macro_f1": 0.87,
+  "minimum_screening_gain": 0.02,
+  "validation_training": false,
+  "test_evaluation": false,
+  "external_evaluation": false
+}
