@@ -1,0 +1,47 @@
+{
+  "stage": 29,
+  "backbones": {
+    "BanglaBERT": {
+      "repo": "csebuetnlp/banglabert",
+      "revision": "9ce791f330578f50da6bc52b54205166fb5d1c8c",
+      "hidden": 768,
+      "official": true,
+      "batch": 32
+    },
+    "XLM-R-Large": {
+      "repo": "FacebookAI/xlm-roberta-large",
+      "revision": "c23d21b0620b635a76227c604d44e43a9f0ee389",
+      "hidden": 1024,
+      "official": false,
+      "batch": 16
+    },
+    "IndicBERTv2": {
+      "repo": "ai4bharat/IndicBERTv2-MLM-only",
+      "revision": "8598f13fe52443bc3fc054fcd665944560145b5c",
+      "hidden": 768,
+      "official": false,
+      "batch": 32
+    }
+  },
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "max_length": 96,
+  "pca_dimension_per_backbone": 128,
+  "latent_dimension": 64,
+  "epochs": 30,
+  "batch_size": 128,
+  "learning_rate": 0.0005,
+  "weight_decay": 0.01,
+  "pooling": "CLS concatenated with masked mean",
+  "minimum_gain": 0.02,
+  "desired_macro_f1": 0.87,
+  "bootstrap_replicates": 5000,
+  "backbone_training": false,
+  "validation_used_for_gradient_training": false,
+  "test_evaluation": false,
+  "external_evaluation": false,
+  "protocol_hash": "9578c7b6a2cf5ef1ccade4cd8d588d5bbed3208961b600bbcb334d0c43aebacf"
+}

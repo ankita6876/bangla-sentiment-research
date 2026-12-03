@@ -1,0 +1,27 @@
+\begin{tabular}{lrrrr}
+\toprule
+system & errors & false_neutral & missed_neutral & polarity_reversal \\
+\midrule
+previous_fusion_no_boundary & 304 & 158 & 122 & 24 \\
+previous_fusion_generic_control & 306 & 161 & 122 & 23 \\
+previous_fusion_full & 306 & 157 & 125 & 24 \\
+previous_weighted_average & 314 & 131 & 160 & 23 \\
+probability_logistic & 316 & 144 & 152 & 20 \\
+previous_logistic_stacking & 316 & 144 & 152 & 20 \\
+equal_pair & 315 & 125 & 163 & 27 \\
+equal_three & 319 & 128 & 166 & 25 \\
+BanglaBERT_original & 338 & 136 & 175 & 27 \\
+representation_full & 338 & 179 & 134 & 25 \\
+representation_concat_linear & 341 & 193 & 128 & 20 \\
+representation_no_reliability & 344 & 183 & 136 & 25 \\
+representation_no_interaction & 352 & 205 & 121 & 26 \\
+IndicBERTv2_original & 354 & 136 & 178 & 40 \\
+representation_generic_control & 355 & 218 & 110 & 27 \\
+representation_probability_linear & 360 & 201 & 137 & 22 \\
+XLM-R-Large_original & 360 & 141 & 184 & 35 \\
+BanglaBERT_representation_linear & 362 & 202 & 135 & 25 \\
+representation_representation_only & 366 & 210 & 133 & 23 \\
+IndicBERTv2_representation_linear & 368 & 212 & 131 & 25 \\
+XLM-R-Large_representation_linear & 380 & 192 & 156 & 32 \\
+\bottomrule
+\end{tabular}

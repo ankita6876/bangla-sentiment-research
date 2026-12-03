@@ -1,0 +1,26 @@
+\begin{tabular}{llrrrrrrr}
+\toprule
+candidate & reference & delta_macro_f1 & ci_low & ci_high & gained & lost & mcnemar_p & mcnemar_holm_p \\
+\midrule
+representation_full & previous_fusion_no_boundary & -0.018665 & -0.032980 & -0.004572 & 72 & 106 & 0.013158 & 0.250011 \\
+representation_full & previous_fusion_generic_control & -0.017831 & -0.031918 & -0.003782 & 75 & 107 & 0.021312 & 0.370747 \\
+representation_full & previous_fusion_full & -0.017744 & -0.031881 & -0.003726 & 74 & 106 & 0.020597 & 0.370747 \\
+representation_full & previous_weighted_average & -0.013983 & -0.028684 & 0.000269 & 83 & 107 & 0.094938 & 1.000000 \\
+representation_full & probability_logistic & -0.013279 & -0.027150 & 0.000504 & 76 & 98 & 0.111120 & 1.000000 \\
+representation_full & previous_logistic_stacking & -0.013279 & -0.027150 & 0.000504 & 76 & 98 & 0.111120 & 1.000000 \\
+representation_full & equal_pair & -0.012984 & -0.027627 & 0.001236 & 83 & 106 & 0.109296 & 1.000000 \\
+representation_full & equal_three & -0.011179 & -0.025905 & 0.003242 & 88 & 107 & 0.197270 & 1.000000 \\
+representation_full & BanglaBERT_original & -0.000339 & -0.016509 & 0.015993 & 114 & 114 & 1.000000 & 1.000000 \\
+representation_full & representation_concat_linear & 0.001214 & -0.011865 & 0.014294 & 75 & 72 & 0.869050 & 1.000000 \\
+representation_full & representation_no_reliability & 0.003657 & -0.009789 & 0.017374 & 84 & 78 & 0.694567 & 1.000000 \\
+representation_full & representation_no_interaction & 0.007200 & -0.006610 & 0.021234 & 93 & 79 & 0.321574 & 1.000000 \\
+representation_full & IndicBERTv2_original & 0.008700 & -0.008183 & 0.024983 & 130 & 114 & 0.336930 & 1.000000 \\
+representation_full & representation_generic_control & 0.009577 & -0.004284 & 0.024095 & 99 & 82 & 0.234245 & 1.000000 \\
+representation_full & representation_probability_linear & 0.011187 & -0.002733 & 0.025172 & 96 & 74 & 0.106987 & 1.000000 \\
+representation_full & XLM-R-Large_original & 0.011701 & -0.004368 & 0.027769 & 128 & 106 & 0.169676 & 1.000000 \\
+representation_full & BanglaBERT_representation_linear & 0.012577 & -0.003026 & 0.029188 & 122 & 98 & 0.120786 & 1.000000 \\
+representation_full & representation_representation_only & 0.016015 & 0.001616 & 0.030386 & 107 & 79 & 0.047441 & 0.759058 \\
+representation_full & IndicBERTv2_representation_linear & 0.017573 & 0.001728 & 0.033401 & 127 & 97 & 0.052424 & 0.786355 \\
+representation_full & XLM-R-Large_representation_linear & 0.024313 & 0.009081 & 0.039787 & 125 & 83 & 0.004358 & 0.087159 \\
+\bottomrule
+\end{tabular}

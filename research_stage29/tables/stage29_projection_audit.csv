@@ -1,0 +1,4 @@
+model,original_dimension,projected_dimension,explained_variance,train_samples,validation_samples
+BanglaBERT,1536,128,0.9331817626953125,9204,1840
+XLM-R-Large,2048,128,0.8980379104614258,9204,1840
+IndicBERTv2,1536,128,0.8631288409233093,9204,1840

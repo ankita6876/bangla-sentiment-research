@@ -1,0 +1,10 @@
+{
+  "stage29_01_macro_f1": "Development validation macro-F1 comparison.",
+  "stage29_02_class_f1": "Class-specific sentiment classification performance.",
+  "stage29_03_calibration_tradeoff": "Discrimination and calibration trade-off.",
+  "stage29_04_paired_bootstrap": "Paired group-bootstrap confidence intervals.",
+  "stage29_05_error_decomposition": "Neutral-related errors and polarity reversals.",
+  "stage29_06_confusion_matrix": "Confusion matrix for the full representation model.",
+  "stage29_07_projection_variance": "OOF-fitted PCA explained variance.",
+  "stage29_08_training_curves": "Fixed-epoch representation classifier training curves."
+}
