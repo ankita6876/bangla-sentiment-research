@@ -1,0 +1,19 @@
+{
+  "official_training_rows": 17836,
+  "conflicting_rows_removed": 257,
+  "normalized_duplicates_removed": 384,
+  "exact_protected_overlap_removed": 8,
+  "near_protected_overlap_removed": 2653,
+  "zero_feature_rows_removed": 3,
+  "token_overlap_removed": 12,
+  "token_conflict_removed": 2,
+  "token_duplicate_removed": 0,
+  "final_auxiliary_rows": 14517,
+  "near_duplicate_threshold": 0.9,
+  "protected_corpora": {
+    "BECS_all": 15584,
+    "SentNoB": 15728,
+    "SentiGOLD": 70000
+  },
+  "heldout_labels_used_for_training": false
+}

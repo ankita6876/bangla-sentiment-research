@@ -1,0 +1,5 @@
+experiment,total_errors,false_neutral,missed_neutral,polarity_reversal,neutral_related_fraction
+E1_standard,340,137,178,25,0.9264705882352942
+E2_adapted,348,131,187,30,0.9137931034482759
+E3_joint,333,113,192,28,0.9159159159159159
+E4_adapted_balanced,349,128,190,31,0.9111747851002865

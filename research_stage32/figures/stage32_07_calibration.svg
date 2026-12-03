@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="569.354347pt" height="279.99625pt" viewBox="0 0 569.354347 279.99625" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-03T09:01:10.844907</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.0, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 279.99625 
+L 569.354347 279.99625 
+L 569.354347 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 123.976563 242.44 
+L 550.853705 242.44 
+L 550.853705 7.2 
+L 123.976563 7.2 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 123.976563 231.747273 
+L 514.679099 231.747273 
+L 514.679099 186.725263 
+L 123.976563 186.725263 
+z
+" clip-path="url(#p82efca40d1)" style="fill: #6685a3"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 123.976563 175.469761 
+L 494.479687 175.469761 
+L 494.479687 130.447751 
+L 123.976563 130.447751 
+z
+" clip-path="url(#p82efca40d1)" style="fill: #6685a3"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 123.976563 119.192249 
+L 529.891806 119.192249 
+L 529.891806 74.170239 
+L 123.976563 74.170239 
+z
+" clip-path="url(#p82efca40d1)" style="fill: #6685a3"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 123.976563 62.914737 
+L 530.526222 62.914737 
+L 530.526222 17.892727 
+L 123.976563 17.892727 
+z
+" clip-path="url(#p82efca40d1)" style="fill: #6685a3"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="m68093e8e4d" d="M 0 0 
+L 0 3.5 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m68093e8e4d" x="123.976563" y="242.44" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="123.976563" y="257.038437" transform="rotate(-0 123.976563 257.038437)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#m68093e8e4d" x="194.414735" y="242.44" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="194.414735" y="257.038437" transform="rotate(-0 194.414735 257.038437)">2</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#m68093e8e4d" x="264.852908" y="242.44" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="264.852908" y="257.038437" transform="rotate(-0 264.852908 257.038437)">4</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m68093e8e4d" x="335.291081" y="242.44" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="335.291081" y="257.038437" transform="rotate(-0 335.291081 257.038437)">6</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#m68093e8e4d" x="405.729254" y="242.44" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="405.729254" y="257.038437" transform="rotate(-0 405.729254 257.038437)">8</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m68093e8e4d" x="476.167427" y="242.44" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="476.167427" y="257.038437" transform="rotate(-0 476.167427 257.038437)">10</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_7">
+      <g>
+       <use xlink:href="#m68093e8e4d" x="546.6056" y="242.44" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="546.6056" y="257.038437" transform="rotate(-0 546.6056 257.038437)">12</text>
+     </g>
+    </g>
+    <g id="text_8">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="337.415134" y="270.716562" transform="rotate(-0 337.415134 270.716562)">Expected calibration error (%)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_8">
+      <defs>
+       <path id="mbbbe156639" d="M 0 0 
+L -3.5 0 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#mbbbe156639" x="123.976563" y="209.236268" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end" x="116.976563" y="213.035487" transform="rotate(-0 116.976563 213.035487)">E3_joint</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_9">
+      <g>
+       <use xlink:href="#mbbbe156639" x="123.976563" y="152.958756" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end" x="116.976563" y="156.757975" transform="rotate(-0 116.976563 156.757975)">E1_standard</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#mbbbe156639" x="123.976563" y="96.681244" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end" x="116.976563" y="100.480463" transform="rotate(-0 116.976563 100.480463)">E2_adapted</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_11">
+      <g>
+       <use xlink:href="#mbbbe156639" x="123.976563" y="40.403732" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end" x="116.976563" y="44.202951" transform="rotate(-0 116.976563 44.202951)">E4_adapted_balanced</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_7">
+    <path d="M 123.976563 242.44 
+L 123.976563 7.2 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 123.976563 242.44 
+L 550.853705 242.44 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start" x="517.679099" y="211.995643" transform="rotate(-0 517.679099 211.995643)">11.09</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start" x="497.479687" y="155.718131" transform="rotate(-0 497.479687 155.718131)">10.52</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start" x="532.891806" y="99.440619" transform="rotate(-0 532.891806 99.440619)">11.53</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start" x="533.526222" y="43.163107" transform="rotate(-0 533.526222 43.163107)">11.54</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p82efca40d1">
+   <rect x="123.976563" y="7.2" width="426.877143" height="235.24"/>
+  </clipPath>
+ </defs>
+</svg>

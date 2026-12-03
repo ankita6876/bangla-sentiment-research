@@ -1,0 +1,17 @@
+{
+  "dataset": "nahid-hub/BLUGE-bengali-sentiment-classification",
+  "revision": "e9242bc4b0595a29203d9234fe60d20399053906",
+  "declared_license": "cc-by-4.0",
+  "dataset_url": "https://huggingface.co/datasets/nahid-hub/BLUGE-bengali-sentiment-classification",
+  "paper_doi": "10.1109/ACCESS.2026.3701520",
+  "source_components": "Merged existing corpora and new annotations",
+  "source_component_attribution_complete": false,
+  "usage": "Exploratory academic research",
+  "raw_redistribution": false,
+  "label_mapping": {
+    "0": "neutral",
+    "1": "positive",
+    "2": "negative"
+  },
+  "official_train_only": true
+}

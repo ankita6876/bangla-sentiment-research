@@ -1,0 +1,37 @@
+[
+  {
+    "repo": "nahid-hub/BLUGE-bengali-sentiment-classification",
+    "revision": "e9242bc4b0595a29203d9234fe60d20399053906",
+    "file": "train.parquet",
+    "sha256": "e585aa0132194ba27ef020bb2b6e232f7eb5d7769d0df831848a37bd0683814f",
+    "rows": 17836
+  },
+  {
+    "repo": "khondoker/SentNoB",
+    "revision": "7f9ab8ccd02457b79cd15d300fc1f0eece47b81b",
+    "file": "Test.csv",
+    "sha256": "46f6f4c2812ea204d08f0c9e77b0b48a4a3a93aa7905e37f65e45ac259507ed6",
+    "rows": 1586
+  },
+  {
+    "repo": "khondoker/SentNoB",
+    "revision": "7f9ab8ccd02457b79cd15d300fc1f0eece47b81b",
+    "file": "Train.csv",
+    "sha256": "2755f05aaa3198b7d7e00241974362a770a4467267048a3956b18ef95116377e",
+    "rows": 12575
+  },
+  {
+    "repo": "khondoker/SentNoB",
+    "revision": "7f9ab8ccd02457b79cd15d300fc1f0eece47b81b",
+    "file": "Val.csv",
+    "sha256": "0b19347a83d5c56a6cff70561291bbe902b743f4a76d8b02eb625cd6880bb3ca",
+    "rows": 1567
+  },
+  {
+    "repo": "SayedShaun/sentigold",
+    "revision": "9dd1c3214bcf743207ecd355cc9f079ff3597cff",
+    "file": "data/train-00000-of-00001.parquet",
+    "sha256": "7004c1c24e5bd8fc6bbb8d2d4f0a822a4c0211b11eaaf47808f7c7c695fa50f7",
+    "rows": 70000
+  }
+]

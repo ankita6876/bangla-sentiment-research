@@ -1,0 +1,11 @@
+{
+  "stage32_01_corpus_distribution": "Class distributions after auxiliary contamination screening.",
+  "stage32_02_contamination_screening": "Sequential auxiliary-data exclusion counts.",
+  "stage32_03_macro_f1": "Development macro-F1 across adaptation strategies.",
+  "stage32_04_class_f1": "Class-specific development F1 scores.",
+  "stage32_05_learning_curves": "Fixed-budget target and joint-training learning curves.",
+  "stage32_06_error_decomposition": "Neutral-related errors and polarity reversals.",
+  "stage32_07_calibration": "Expected calibration error across training strategies.",
+  "stage32_08_bootstrap": "Paired group-bootstrap 95% confidence intervals.",
+  "stage32_09_confusion_matrix": "Confusion matrix of the best development configuration."
+}

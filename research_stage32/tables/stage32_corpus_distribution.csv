@@ -1,0 +1,4 @@
+corpus,samples,negative,neutral,positive
+BECS train,9204,2577,3545,3082
+BECS validation,1840,496,733,611
+BLUGE screened train,14517,4606,5017,4894
