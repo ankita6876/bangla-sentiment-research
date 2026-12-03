@@ -1,0 +1,7 @@
+experiment,total_errors,false_neutral,missed_neutral,polarity_reversal,neutral_related_error_fraction
+E1_standard,363,144,192,27,0.9256198347107438
+E2_generic,358,146,184,28,0.9217877094972067
+E3_hierarchical,352,136,190,26,0.9261363636363636
+E4_separation_only,359,147,184,28,0.9220055710306406
+E5_sednet_full,352,140,185,27,0.9232954545454546
+E6_no_separation,352,136,190,26,0.9261363636363636

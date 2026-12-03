@@ -1,0 +1,56 @@
+{
+  "stage": 31,
+  "model": "csebuetnlp/banglabert",
+  "revision": "9ce791f330578f50da6bc52b54205166fb5d1c8c",
+  "seed": 42,
+  "max_length": 96,
+  "microbatch": 16,
+  "accumulation": 2,
+  "effective_batch": 32,
+  "epochs": 4,
+  "encoder_lr": 2e-05,
+  "head_lr": 0.0001,
+  "weight_decay": 0.01,
+  "hidden_dimension": 128,
+  "dropout": 0.15,
+  "auxiliary_weight": 0.2,
+  "separation_weight": 0.05,
+  "balance_weight": 0.02,
+  "consistency_weight": 0.1,
+  "experiments": [
+    [
+      "E1_standard",
+      "standard"
+    ],
+    [
+      "E2_generic",
+      "generic"
+    ],
+    [
+      "E3_hierarchical",
+      "hierarchical"
+    ],
+    [
+      "E4_separation_only",
+      "separation_only"
+    ],
+    [
+      "E5_sednet_full",
+      "full"
+    ],
+    [
+      "E6_no_separation",
+      "no_separation"
+    ]
+  ],
+  "train_membership_sha256": "72b3cb275e47e5a8b9c5f64201771e41deb313e711b9c2ae79bb1509f7ed7f36",
+  "validation_membership_sha256": "d64fbf0ea3cd419c2c83f765e7f73ec857dbc937a565d7986f60d17eacefec4e",
+  "source_sha256": "e64f0a1b23f1fe32ee334968b61f606fa2c50b9738ff13c4065e2cf5d4304d6c",
+  "checkpoint_selection": "fixed_final_epoch",
+  "additional_training_data": false,
+  "counterfactual_training": false,
+  "test_access": false,
+  "external_access": false,
+  "development_only": true,
+  "config_hash": "c05d49b083dc9d131b5d92177b727e4bd6e6bd026b59a4f45a7d205146625d9b"
+}

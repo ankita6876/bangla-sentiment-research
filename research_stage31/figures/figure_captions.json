@@ -1,0 +1,10 @@
+{
+  "stage31_01_macro_f1": "Controlled development macro-F1 comparison.",
+  "stage31_02_class_f1": "Class-specific development F1 scores.",
+  "stage31_03_learning_curves": "Development learning curves; fixed final epoch.",
+  "stage31_04_calibration": "Expected calibration error; lower is better.",
+  "stage31_05_error_decomposition": "Neutral-related and polarity-reversal errors.",
+  "stage31_06_parameters": "Total model parameter counts.",
+  "stage31_07_bootstrap": "Paired group-bootstrap 95% confidence intervals.",
+  "stage31_08_confusion_matrix": "Full SED-Net development confusion matrix."
+}

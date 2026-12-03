@@ -1,0 +1,37 @@
+source,symbol,line_start,line_end,mechanisms
+fixed_epoch_oof_training_f4610f5868c0.py,train_oof29,1,394,
+original_stage6d.py,AMSCNetV2,296,531,
+original_stage6d.py,objective_d,533,560,
+original_stage7b_source.py,PASNet,787,947,
+original_stage7b_source.py,objective,987,1028,
+original_stage7b_source.py,train_experiment,1151,1426,
+recovered_training_engine_2b15b3ab89b5.py,train_model,955,1348,
+stage13_complete_0342d60a1e8b.py,CSENet13,995,1297,"evidence, complementary"
+stage13_complete_0342d60a1e8b.py,objective13,1305,1419,evidence
+stage13_complete_0342d60a1e8b.py,train13,1862,2295,evidence
+stage15_complete_e4f4ec5f74c9.py,RASNet,1111,1240,
+stage15_complete_e4f4ec5f74c9.py,compute_loss,1252,1296,
+stage15_complete_e4f4ec5f74c9.py,train_run,1603,1915,
+stage25_complete_ab1b079e5a39.py,train_experiment,1342,1736,consistency
+stage28bc_complete_0a416df2f757.py,CSEFNet29,1164,1275,evidence
+stage28bc_complete_0a416df2f757.py,GenericFusion29,1277,1301,
+stage29_complete_fc99e0f23fa1.py,RepresentationNet,1719,1885,complementary
+stage29_complete_fc99e0f23fa1.py,GenericRepresentationControl,1898,1951,
+stage29_complete_repaired_4b4468948c97.py,RepresentationNet,1823,1989,complementary
+stage29_complete_repaired_4b4468948c97.py,GenericRepresentationControl,2002,2055,
+stage6e_complete.py,MatchedControlE,513,621,
+stage7b_complete.py,PASNet,787,947,
+stage7b_complete.py,objective,987,1028,
+stage7b_complete.py,train_experiment,1151,1426,
+stage7de_complete.py,PrototypeExpert,1857,1919,
+stage7de_complete.py,HardExampleExpert,1921,2003,token_gate
+stage7de_complete.py,GenericExpert,2005,2034,
+stage7de_complete.py,DGSLNet,2036,2293,
+stage7de_complete.py,objective,2425,2574,
+stage8a_complete.py,AttentionPool8,577,618,
+stage8a_complete.py,MultiPrototype8,620,673,
+stage8a_complete.py,HDSNet,675,962,"hierarchical, complementary"
+stage8a_complete.py,objective8,1213,1388,"hierarchical, complementary"
+stage8b_complete.py,CERNet,720,812,evidence
+stage8c_complete.py,RAPNet,714,926,
+stage8c_complete.py,objective8c,939,970,
