@@ -1,0 +1,10 @@
+\begin{tabular}{lrrrrrrrrrr}
+\toprule
+experiment & accuracy & macro_f1 & macro_precision & macro_recall & negative_f1 & neutral_f1 & positive_f1 & nll & brier & ece \\
+\midrule
+G1_zero_shot & 0.345109 & 0.273755 & 0.230360 & 0.372207 & 0.476723 & 0.344544 & 0.000000 & 1.419300 & 0.821870 & 0.293265 \\
+G2_standard_qlora & 0.765761 & 0.767199 & 0.767030 & 0.767537 & 0.756219 & 0.738420 & 0.806959 & 0.562440 & 0.325141 & 0.057408 \\
+G3_boundary_instruction & 0.767935 & 0.769425 & 0.767958 & 0.771983 & 0.754352 & 0.735967 & 0.817955 & 0.573013 & 0.327067 & 0.047099 \\
+historical_best & 0.834783 & 0.835887 & 0.839377 & 0.833086 & 0.825593 & 0.813582 & 0.868486 & 0.433929 & 0.245917 & 0.027315 \\
+\bottomrule
+\end{tabular}

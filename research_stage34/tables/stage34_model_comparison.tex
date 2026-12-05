@@ -1,0 +1,9 @@
+\begin{tabular}{lrrrrrrrrrrrrrr}
+\toprule
+experiment & trainable_parameters & attempted_updates & successful_updates & runtime_minutes & accuracy & macro_f1 & macro_precision & macro_recall & negative_f1 & neutral_f1 & positive_f1 & nll & brier & ece \\
+\midrule
+G3_boundary_instruction & 18464768 & 576 & 575 & 51.883174 & 0.767935 & 0.769425 & 0.767958 & 0.771983 & 0.754352 & 0.735967 & 0.817955 & 0.573013 & 0.327067 & 0.047099 \\
+G2_standard_qlora & 18464768 & 576 & 576 & 51.698824 & 0.765761 & 0.767199 & 0.767030 & 0.767537 & 0.756219 & 0.738420 & 0.806959 & 0.562440 & 0.325141 & 0.057408 \\
+G1_zero_shot & 0 & 0 & 0 & 1.271424 & 0.345109 & 0.273755 & 0.230360 & 0.372207 & 0.476723 & 0.344544 & 0.000000 & 1.419300 & 0.821870 & 0.293265 \\
+\bottomrule
+\end{tabular}

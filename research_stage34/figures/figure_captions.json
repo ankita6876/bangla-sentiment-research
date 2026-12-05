@@ -1,0 +1,11 @@
+{
+  "stage34_01_macro_f1": "Generative classification versus historical development best.",
+  "stage34_02_classwise_f1": "Class-specific sentiment performance.",
+  "stage34_03_calibration": "Calibration of constrained class probabilities.",
+  "stage34_04_errors": "Neutral-related errors and polarity reversals.",
+  "stage34_05_learning_curves": "Fixed-budget QLoRA learning curves.",
+  "stage34_06_bootstrap": "Paired group-bootstrap confidence intervals.",
+  "stage34_cm_G1_zero_shot": "Confusion matrix for G1_zero_shot.",
+  "stage34_cm_G2_standard_qlora": "Confusion matrix for G2_standard_qlora.",
+  "stage34_cm_G3_boundary_instruction": "Confusion matrix for G3_boundary_instruction."
+}

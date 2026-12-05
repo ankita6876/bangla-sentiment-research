@@ -1,0 +1,18 @@
+{
+  "class_codes": [
+    "A",
+    "B",
+    "C"
+  ],
+  "class_token_ids": [
+    32,
+    33,
+    34
+  ],
+  "train_primary_truncated": 402,
+  "validation_primary_truncated": 82,
+  "train_boundary_truncated": 438,
+  "train_polarity_truncated": 392,
+  "max_length": 192,
+  "primary_token_overlap": 0
+}

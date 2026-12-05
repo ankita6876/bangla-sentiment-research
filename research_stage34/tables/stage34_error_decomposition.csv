@@ -1,0 +1,5 @@
+experiment,errors,false_neutral,missed_neutral,polarity_reversal,neutral_related_fraction
+G1_zero_shot,1205,473,482,250,0.7925311203319502
+G2_standard_qlora,431,193,191,47,0.8909512761020881
+G3_boundary_instruction,427,179,202,46,0.892271662763466
+historical_best,304,158,122,24,0.9210526315789473

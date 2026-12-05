@@ -1,0 +1,11 @@
+\begin{tabular}{llrrrrrrr}
+\toprule
+candidate & reference & macro_f1_delta & ci_lower & ci_upper & gained & lost & mcnemar_p & holm_mcnemar_p \\
+\midrule
+G2_standard_qlora & G1_zero_shot & 0.493444 & 0.469068 & 0.518609 & 927 & 153 & 0.000000 & 0.000000 \\
+G3_boundary_instruction & G1_zero_shot & 0.495669 & 0.471280 & 0.520641 & 927 & 149 & 0.000000 & 0.000000 \\
+G3_boundary_instruction & G2_standard_qlora & 0.002225 & -0.009939 & 0.014871 & 67 & 63 & 0.792583 & 0.792583 \\
+G2_standard_qlora & historical_best & -0.068688 & -0.086303 & -0.050488 & 82 & 209 & 0.000000 & 0.000000 \\
+G3_boundary_instruction & historical_best & -0.066463 & -0.084760 & -0.048125 & 88 & 211 & 0.000000 & 0.000000 \\
+\bottomrule
+\end{tabular}
